@@ -1,5 +1,5 @@
 -- =====================================================================
--- SubscribeCo Churn Analysis | Chapter 3: Interrogating the Data (SQL)
+-- SubscribeCo Churn Analysis | Business Questions (SQL)
 -- Database: PostgreSQL   |   Table: customers (7,043 rows)
 -- 12 queries, basic -> advanced. Each answers ONE business question
 -- and ends with a one-line plain-English insight.

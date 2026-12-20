@@ -1,4 +1,4 @@
-# Chapter 1: Project Brief
+# Project Brief
 
 **Client:** SubscribeCo (a fictional subscription company)
 **Stakeholder:** Head of Customer Success
@@ -62,5 +62,5 @@ Support tickets, complaints, NPS / satisfaction scores, marketing spend, competi
 | 4 | EDA charts + customer personas | `notebooks/02_eda_personas.ipynb`, `images/` |
 | 5 | Churn risk model (Low / Medium / High) | `notebooks/03_churn_risk_model.ipynb` |
 | 6 | Revenue impact + 3 recommendations | `notebooks/04_revenue_impact.ipynb` |
-| 7 | 3-page Power BI dashboard build guide | `dashboard/` |
-| 8 | README case study + interview prep | `README.md`, `docs/08_interview_prep.md` |
+| 7 | 3-page Power BI dashboard | `dashboard/SubscribeCo_Churn_Dashboard.pbip` |
+| 8 | README case study | `README.md` |

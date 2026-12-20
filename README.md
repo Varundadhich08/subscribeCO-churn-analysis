@@ -4,8 +4,6 @@
 
 `PostgreSQL` · `Python (pandas, seaborn, scikit-learn)` · `Jupyter` · `Power BI` · `Git`
 
-![Executive Summary dashboard](images/dashboard_page1_executive_summary.png)
-
 ---
 
 ## 1. The problem
@@ -50,7 +48,7 @@ I turned that worry into **5 business questions** and **4 KPIs** ([project brief
 | **4. EDA** | 8 insight-titled charts; 5 rule-based customer personas | [`notebooks/02_eda_personas.ipynb`](notebooks/02_eda_personas.ipynb) |
 | **5. Model** | Explainable logistic regression → churn probability → Low / Medium / High risk; top factors as odds ratios | [`notebooks/03_churn_risk_model.ipynb`](notebooks/03_churn_risk_model.ipynb) |
 | **6. Money** | Revenue lost, 3 costed recommendations, de-duplicated combined estimate, sensitivity table | [`notebooks/04_revenue_impact.ipynb`](notebooks/04_revenue_impact.ipynb) |
-| **7. Dashboard** | 3-page Power BI report: Executive Summary → Why They Leave → Action List | [`dashboard/SubscribeCo_Churn_Dashboard.pbip`](dashboard/SubscribeCo_Churn_Dashboard.pbip), [guide](dashboard/powerbi_build_guide.md) |
+| **7. Dashboard** | 3-page Power BI report: Executive Summary → Why They Leave → Action List | [`dashboard/SubscribeCo_Churn_Dashboard.pbip`](dashboard/SubscribeCo_Churn_Dashboard.pbip) |
 
 ## 4. Key findings
 
@@ -121,13 +119,8 @@ Offers go **only to active Medium/High-risk customers** in each segment, so we d
 
 ## 7. Dashboard
 
-| Why They Leave | Action List |
-|---|---|
-| ![](images/dashboard_page2_why_they_leave.png) | ![](images/dashboard_page3_action_list.png) |
+**Open it:** [`dashboard/SubscribeCo_Churn_Dashboard.pbip`](dashboard/SubscribeCo_Churn_Dashboard.pbip) in Power BI Desktop (3 pages, 29 visuals, 33 DAX measures, what-if retention slider). Pages: **Executive Summary** → **Why They Leave** → **Action List**. Saved as a Power BI Project, so the whole report is reviewable text in Git.
 
-**Open it:** [`dashboard/SubscribeCo_Churn_Dashboard.pbip`](dashboard/SubscribeCo_Churn_Dashboard.pbip) in Power BI Desktop (3 pages, 29 visuals, 33 DAX measures, what-if retention slider). It's a Power BI Project generated from code (`scripts/build_powerbi_project.py`), so the whole report is reviewable text in Git.
-
-*Images above are design mockups made from the same data; the build walkthrough, DAX and theme are in [`dashboard/`](dashboard/powerbi_build_guide.md).*
 
 ## 8. Limitations & next steps
 
@@ -142,12 +135,12 @@ Offers go **only to active Medium/High-risk customers** in each segment, so we d
 ├── data/
 │   ├── raw/telco_churn_raw.csv          # original data (never edited)
 │   └── processed/                       # clean data, scored customers, action list
-├── docs/                                # brief, cleaning log, SQL results, interview prep
+├── docs/                                # brief, cleaning log, SQL results
 ├── sql/                                 # PostgreSQL table + 12 business queries
 ├── notebooks/                           # 01 cleaning → 02 EDA → 03 model → 04 money
-├── dashboard/                           # Power BI project (.pbip), guide, DAX measures, theme
-├── scripts/                             # load to PostgreSQL, run SQL, draw mockups
-└── images/                              # all charts and dashboard pages
+├── dashboard/                           # Power BI project (.pbip)
+├── scripts/                             # load data into PostgreSQL
+└── images/                              # all charts
 ```
 
 ## 10. How to run it
@@ -157,7 +150,6 @@ python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 python -m notebook        # run notebooks 01 → 04 in order
-python scripts/run_sql_queries.py        # runs all 12 SQL queries (DuckDB, no setup needed)
 ```
 
 For PostgreSQL: create a database `subscribeco`, then run `sql/00_create_table.sql`, or `python scripts/load_to_postgres.py` (set `$env:PGPASSWORD` first).

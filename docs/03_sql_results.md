@@ -1,4 +1,4 @@
-# Chapter 3: SQL Results
+# SQL Results
 
 Results of `sql/01_business_questions.sql` (12 queries) on the clean data (7,043 customers). Money in ₹ at $1 = ₹85.
 
@@ -349,21 +349,3 @@ ORDER BY tenure_months;
 | 72 | 6 | 49,406 | 100 |
 
 > 💡 **Insight:** 16% of all lost revenue comes from customers who left in month 1, and about 50% from customers in their first year, so fixing the first 12 months protects half the losses.
-
----
-
-## ⚠️ Common beginner mistakes in SQL
-1. **Integer division:** `SUM(churn_flag) / COUNT(*)` can return 0 in PostgreSQL, because whole number ÷ whole number gives a whole number. Multiply by `100.0` first.
-2. **Forgetting GROUP BY columns:** every non-aggregated column in SELECT must be in GROUP BY.
-3. **Using WHERE instead of HAVING:** WHERE filters rows *before* grouping; HAVING filters groups *after*.
-4. **Comparing unfair groups:** add-ons need internet, so Q09 only looks at internet customers.
-5. **Trusting tiny groups:** a 100% churn rate on 3 customers means nothing. Use `HAVING COUNT(*) >= 100`.
-6. **Window vs GROUP BY confusion:** `SUM() OVER ()` keeps every row and adds the total beside it; GROUP BY collapses rows.
-
-## ✅ Chapter summary
-**What I built:** 12 SQL queries, from basic counts to CTEs and window functions, each answering a business question with a one-line insight.
-
-**What I learned:** `AVG(flag)` gives a rate, CASE WHEN builds custom segments, CTEs make long queries readable, and window functions show each group's share of the total.
-
-**💬 Interview line:**
-> *"Using window functions, I found that one segment, month-to-month customers paying by electronic check, caused 55% of all lost revenue. That turned a vague churn problem into one clear target."*
