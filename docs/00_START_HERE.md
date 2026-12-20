@@ -12,7 +12,7 @@ This project was built for you end to end. Here's how to **learn it**, **own it*
 | 4 | EDA | `notebooks/02_eda_personas.ipynb` | name the 5 personas and their churn rates |
 | 5 | Model | `notebooks/03_churn_risk_model.ipynb` | explain AUC, recall and why accuracy misleads |
 | 6 | Money | `notebooks/04_revenue_impact.ipynb` | do the R1 math on paper |
-| 7 | Dashboard | `dashboard/powerbi_build_guide.md` | build the 3 pages yourself in Power BI |
+| 7 | Dashboard | `dashboard/SubscribeCo_Churn_Dashboard.pbip` + `dashboard/powerbi_build_guide.md` | explain every visual and DAX measure on the 3 pages |
 | 8 | Pitch | `docs/08_interview_prep.md` | give the 60-second pitch out loud |
 
 Every notebook has **🧠 Try first** prompts. Cover the code below them and try before you read.
@@ -22,7 +22,7 @@ Every chapter ends with **beginner mistakes**, **what you built / learned**, and
 
 - [ ] Replace `[Your Name]`, `[LinkedIn]`, `[Email]` in `README.md` and `docs/01_project_brief.md`
 - [ ] Install PostgreSQL + pgAdmin and run `sql/00_create_table.sql`, then the 12 queries (screenshot one result for your README)
-- [ ] Build the Power BI dashboard from the guide, save it as `dashboard/SubscribeCo_Churn_Dashboard.pbix`, and replace the `images/dashboard_page*.png` mockups with real screenshots
+- [ ] Open the ready-made dashboard `dashboard/SubscribeCo_Churn_Dashboard.pbip` in Power BI Desktop, click **Refresh**, then **File → Save as** `.pbix`. Take screenshots of the 3 pages and replace the `images/dashboard_page*.png` mockups
 - [ ] Create a public GitHub repo named `subscribeco-churn-analysis` and push (commands below)
 - [ ] Re-run every notebook yourself once (Kernel → Restart & Run All) so you've seen it work with your own eyes
 
