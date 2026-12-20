@@ -1,0 +1,140 @@
+// =====================================================================
+// SubscribeCo Churn Dashboard | DAX measures
+// Table name used below: customers_scored  (from data/processed/customers_scored.csv)
+// How to add: Home -> New measure -> paste ONE measure at a time.
+// Tip: create an empty table "_Measures" (Enter data -> load an empty table)
+//      and put every measure there, so they're easy to find.
+// =====================================================================
+
+
+// ---------- 1. Core counts ----------
+Total Customers = COUNTROWS ( customers_scored )
+
+Churned Customers =
+CALCULATE ( [Total Customers], customers_scored[churn] = "Yes" )
+
+Active Customers =
+CALCULATE ( [Total Customers], customers_scored[churn] = "No" )
+
+
+// ---------- 2. KPI 1: Churn Rate ----------
+// Format: Percentage, 1 decimal
+Churn Rate =
+DIVIDE ( [Churned Customers], [Total Customers] )
+
+// How far a segment is above/below the company average (for bar labels & tooltips)
+Churn Rate vs Company =
+[Churn Rate] - CALCULATE ( [Churn Rate], ALL ( customers_scored ) )
+
+
+// ---------- 3. KPI 2: Revenue lost (₹) ----------
+Monthly Revenue =
+SUM ( customers_scored[monthly_charges_inr] )
+
+Monthly Revenue Lost =
+CALCULATE ( [Monthly Revenue], customers_scored[churn] = "Yes" )
+
+Yearly Revenue Lost =
+[Monthly Revenue Lost] * 12
+
+% Revenue Lost =
+DIVIDE ( [Monthly Revenue Lost], [Monthly Revenue] )
+
+// Display versions in lakhs / crores for KPI cards (text measures)
+Monthly Revenue Lost (display) =
+"₹" & FORMAT ( [Monthly Revenue Lost] / 10000000, "0.00" ) & " Cr"
+
+Yearly Revenue Lost (display) =
+"₹" & FORMAT ( [Yearly Revenue Lost] / 10000000, "0.00" ) & " Cr"
+
+
+// ---------- 4. KPI 3: Average tenure ----------
+Avg Tenure (months) =
+AVERAGE ( customers_scored[tenure_months] )
+
+Avg Tenure - Churned =
+CALCULATE ( [Avg Tenure (months)], customers_scored[churn] = "Yes" )
+
+Avg Tenure - Stayed =
+CALCULATE ( [Avg Tenure (months)], customers_scored[churn] = "No" )
+
+
+// ---------- 5. KPI 4: Customer Lifetime Value ----------
+// Historical CLV = what an average customer has paid us so far
+Avg CLV =
+AVERAGE ( customers_scored[total_charges_inr] )
+
+// Simple CLV for comparing segments = avg monthly bill x avg tenure
+Simple CLV =
+AVERAGE ( customers_scored[monthly_charges_inr] ) * [Avg Tenure (months)]
+
+
+// ---------- 6. Risk (from the churn model) ----------
+High Risk Active Customers =
+CALCULATE (
+    [Total Customers],
+    customers_scored[risk_band] = "High",
+    customers_scored[churn] = "No"
+)
+
+Medium Risk Active Customers =
+CALCULATE (
+    [Total Customers],
+    customers_scored[risk_band] = "Medium",
+    customers_scored[churn] = "No"
+)
+
+Yearly Revenue at Risk (High) =
+CALCULATE (
+    [Monthly Revenue],
+    customers_scored[risk_band] = "High",
+    customers_scored[churn] = "No"
+) * 12
+
+Expected Monthly Loss (Active) =
+CALCULATE (
+    SUM ( customers_scored[expected_monthly_loss_inr] ),
+    customers_scored[churn] = "No"
+)
+
+
+// ---------- 7. Headline text for the Executive Summary ----------
+Headline =
+"We lost " & FORMAT ( [Churned Customers], "#,0" ) & " customers ("
+    & FORMAT ( [Churn Rate], "0.0%" ) & ") last month, taking "
+    & [Monthly Revenue Lost (display)] & " of monthly revenue. "
+    & "Month-to-month customers in their first year are the biggest risk."
+
+
+// ---------- 8. What-if: retention slider ----------
+// First create the parameter: Modeling -> New parameter -> Numeric range
+//   Name: Retention %   Min: 0   Max: 0.5   Increment: 0.05   Default: 0.2
+// Power BI then creates the table 'Retention %' and the measure [Retention % Value].
+Month-to-Month Revenue Lost =
+CALCULATE ( [Monthly Revenue Lost], customers_scored[contract] = "Month-to-month" )
+
+What-If Yearly Savings =
+[Month-to-Month Revenue Lost] * [Retention % Value] * 12
+
+What-If Savings (display) =
+"Keeping " & FORMAT ( [Retention % Value], "0%" )
+    & " of month-to-month leavers saves ₹"
+    & FORMAT ( [What-If Yearly Savings] / 10000000, "0.00" ) & " Cr a year"
+
+
+// ---------- 9. Helper calculated COLUMNS (New column, not New measure) ----------
+// Sort risk bands High -> Medium -> Low  (then: select risk_band -> Sort by column -> Risk Order)
+// Risk Order = SWITCH ( customers_scored[risk_band], "High", 1, "Medium", 2, "Low", 3 )
+
+// Sort tenure groups in time order (select tenure_group -> Sort by column -> Tenure Order)
+// Tenure Order = SWITCH ( customers_scored[tenure_group],
+//     "0-6 months", 1, "7-12 months", 2, "13-24 months", 3, "25-48 months", 4, "49-72 months", 5 )
+
+// Colour for conditional formatting in the Action List table (Format -> Cell elements -> Field value)
+Risk Colour =
+SWITCH (
+    SELECTEDVALUE ( customers_scored[risk_band] ),
+    "High", "#F47230",
+    "Medium", "#F2A600",
+    "Low", "#B8C4D6"
+)
