@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+nbconvert
+sqlalchemy
+psycopg2-binary
+duckdb
