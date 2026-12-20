@@ -88,7 +88,7 @@ Then set the sort order: select `risk_band` → **Column tools → Sort by colum
 | Row 1: 4 equal cards | **Card (new)** × 4 | `Churn Rate` (orange), `Monthly Revenue Lost (display)` (orange), `Avg Tenure (months)`, `Avg CLV`. Add a reference label under each: "1,869 of 7,043 left", "₹14.19 Cr a year", "Leavers 18 mo vs stayers 38 mo", "Two-year ₹2.9 L vs M2M ₹1.0 L" |
 | Row 2: full-width banner | **Card** showing the `Headline` measure | 13pt, left-aligned, thin orange accent bar on the left (a narrow rectangle) |
 | Row 3 left | **Clustered bar chart** | Y-axis `contract`, X-axis `Churn Rate`. Data labels ON. Conditional colour: Month-to-month = orange, others grey |
-| Row 3 middle | **Line chart** | X-axis `tenure_group` (sorted by Tenure Order), Y-axis `Churn Rate`. Markers ON, data labels ON |
+| Row 3 middle | **Line chart** | X-axis `tenure_group` (sorted by `tenure_order`), Y-axis `Churn Rate`. Markers ON, data labels ON |
 | Row 3 right | **Clustered bar chart** | Y-axis `contract`, X-axis `Monthly Revenue Lost` |
 
 **Headline insight to show:** *"We lost 1,869 customers (26.5%) last month, taking ₹1.18 Cr of monthly revenue. One segment (month-to-month + electronic check) causes 56% of losses."*
@@ -114,7 +114,7 @@ Then set the sort order: select `risk_band` → **Column tools → Sort by colum
 |---|---|---|
 | Row 1 | **Cards** × 3 | `High Risk Active Customers` (orange), `Medium Risk Active Customers` (amber), `Yearly Revenue at Risk (High)` |
 | Row 1 right | **Slicer** (the `Retention %` parameter) + **Card** with `What-If Savings (display)` | Move the slider and the savings update live |
-| Left | **Bar chart** | `risk_band` (sorted by Risk Order) vs `Total Customers` |
+| Left | **Bar chart** | `risk_band` (sorted by `risk_order`) vs `Total Customers` |
 | Right (big) | **Table** | `customer_id`, `persona`, `contract`, `tenure_months`, `payment_method`, `monthly_charges_inr`, `churn_probability` (as %), `main_risk_reason`. Sort by `expected_monthly_loss_inr` descending. **Conditional formatting:** `churn_probability` → Background colour → Field value → `Risk Colour` |
 | Top of page | **Slicer** | `risk_band` (default: High) |
 
