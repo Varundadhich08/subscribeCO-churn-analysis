@@ -74,7 +74,7 @@ Open `dashboard/dax_measures.dax` and add each measure (**Home** → **New measu
 | Monthly Revenue, Monthly Revenue Lost, Yearly Revenue Lost, Avg CLV, Simple CLV | Currency ₹ (English (India)), 0 decimals |
 | Avg Tenure (months) | Decimal, 1 decimal |
 
-Also add the two **calculated columns** at the bottom of the file (`Risk Order`, `Tenure Order`) and use **Sort by column** so bands and tenure groups sort in a sensible order, not alphabetically.
+Then set the sort order: select `risk_band` → **Column tools → Sort by column → `risk_order`**, and `tenure_group` → **Sort by column → `tenure_order`**. Both helper columns are already in the CSV. ⚠️ Don't recreate them as DAX calculated columns: a calculated column that reads the column it sorts causes a **circular dependency** error.
 
 **Create the What-If slider:** **Modeling** → **New parameter** → **Numeric range** → Name `Retention %`, Min 0, Max 0.5, Increment 0.05, Default 0.2. Tick "Add slicer to this page".
 
@@ -133,7 +133,7 @@ Also add the two **calculated columns** at the bottom of the file (`Risk Order`,
 ## ⚠️ Common beginner mistakes in Power BI
 1. **Using implicit measures** (dragging a column and letting Power BI "Sum" it). Write explicit DAX measures; they're reusable and correct.
 2. **Averaging percentages.** Churn Rate must be `DIVIDE(churned, total)`, never the average of segment rates.
-3. **Alphabetical sorting** of bands ("High, Low, Medium"). Use Sort by column.
+3. **Alphabetical sorting** of bands ("High, Low, Medium"). Use Sort by column, with a sort column that comes from the data, not a DAX calculated column built from the same column (that causes a circular dependency).
 4. **Pie charts with many slices** and 3D visuals. Use bars.
 5. **Too much on one page.** Each page answers one question.
 6. **Using `/` instead of `DIVIDE()`**. DIVIDE handles divide-by-zero safely.

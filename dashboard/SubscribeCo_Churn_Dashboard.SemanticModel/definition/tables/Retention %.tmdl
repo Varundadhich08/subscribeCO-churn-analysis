@@ -7,17 +7,19 @@ table 'Retention %'
 
 	column 'Retention %'
 		dataType: double
-		isDataTypeInferred
 		formatString: 0%
 		lineageTag: 7ab7332f-d2af-5992-9cae-4c8b8dd8fae9
 		summarizeBy: none
-		isNameInferred
-		sourceColumn: [Retention %]
+		sourceColumn: Retention %
 
 		annotation SummarizationSetBy = User
 
-	partition 'Retention %' = calculated
+	partition 'Retention %' = m
 		mode: import
-		source = SELECTCOLUMNS ( GENERATESERIES ( 0, 50, 5 ), "Retention %", [Value] / 100 )
+		source =
+				let
+				    Source = #table(type table [#"Retention %" = number], List.Transform({0..10}, each {_ * 5 / 100}))
+				in
+				    Source
 
-	annotation PBI_Id = e18b3fa3181555a09bffead582982a43
+	annotation PBI_ResultType = Table

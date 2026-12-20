@@ -60,7 +60,10 @@ COLUMN_FORMATS = {
     "monthly_charges": "\\$#,0.00", "total_charges": "\\$#,0.00", "churn_probability": "0.0%",
     "coefficient": "0.00", "odds_ratio": "0.00",
 }
-SORT_BY = {"risk_band": "Risk Order", "tenure_group": "Tenure Order"}
+# Sort-order columns come precomputed in the CSV (NOT DAX calculated columns: a calculated
+# column that reads the column it sorts creates a circular dependency in Power BI).
+SORT_BY = {"risk_band": "risk_order", "tenure_group": "tenure_order"}
+HIDDEN = {"risk_order", "tenure_order", "importance_rank"}
 
 # (name, DAX expression, format string)
 MEASURES = {
@@ -116,7 +119,7 @@ MEASURES = {
     ],
     "churn_drivers": [
         ("Factor Weight (Top 8)",
-         "IF ( MAX ( churn_drivers[Importance Rank] ) <= 8, SUM ( churn_drivers[coefficient] ) )", "0.00"),
+         "IF ( MAX ( churn_drivers[importance_rank] ) <= 8, SUM ( churn_drivers[coefficient] ) )", "0.00"),
         ("Odds Ratio", "MAX ( churn_drivers[odds_ratio] )", '0.00"x"'),
         ("Factor Colour", f'IF ( SUM ( churn_drivers[coefficient] ) > 0, "{ORANGE}", "{BLUE}" )', None),
     ],
@@ -126,16 +129,8 @@ MEASURES = {
     ],
 }
 
-CALC_COLUMNS = {
-    "customers_scored": [
-        ("Risk Order", 'SWITCH ( customers_scored[risk_band], "High", 1, "Medium", 2, 3 )'),
-        ("Tenure Order", 'SWITCH ( customers_scored[tenure_group], "0-6 months", 1, "7-12 months", 2, '
-                         '"13-24 months", 3, "25-48 months", 4, 5 )'),
-    ],
-    "churn_drivers": [
-        ("Importance Rank", "RANKX ( ALL ( churn_drivers ), ABS ( churn_drivers[coefficient] ), , DESC, DENSE )"),
-    ],
-}
+# No calculated columns or calculated tables anywhere in the model: only imported data
+# and measures, so no circular dependency is possible.
 
 
 def tmdl_measure(table, name, expr, fmt):
@@ -159,14 +154,12 @@ def tmdl_csv_table(table, csv_file):
         if col in COLUMN_FORMATS:
             block.append(f"\t\tformatString: {COLUMN_FORMATS[col]}")
         block += [f"\t\tlineageTag: {guid(table, col)}", "\t\tsummarizeBy: none", f"\t\tsourceColumn: {col}"]
+        if col in HIDDEN:
+            block.append("\t\tisHidden")
         if col in SORT_BY and table == "customers_scored":
             block.append(f"\t\tsortByColumn: {q(SORT_BY[col])}")
         block += ["", "\t\tannotation SummarizationSetBy = User", ""]
         out.append("\n".join(block))
-    for name, expr in CALC_COLUMNS.get(table, []):
-        out.append("\n".join([f"\tcolumn {q(name)} = {expr}", "\t\tdataType: int64", "\t\tformatString: 0",
-                              f"\t\tlineageTag: {guid(table, name)}", "\t\tsummarizeBy: none", "",
-                              "\t\tannotation SummarizationSetBy = User", ""]))
     # Power Query (M): read the CSV from the DataFolder parameter and set column types
     types = ", ".join(f'{{"{c}", {TYPE_MAP[t][1]}}}' for c, t in df.dtypes.astype(str).items())
     m = [
@@ -185,17 +178,23 @@ def tmdl_csv_table(table, csv_file):
 
 
 def tmdl_retention_table():
+    """What-if table (0%, 5% ... 50%), built in Power Query as an imported table.
+    No DAX calculated table, so it can't take part in a circular dependency."""
     t = "Retention %"
     out = [f"table {q(t)}", f"\tlineageTag: {guid(t)}", ""]
     for name, expr, fmt in MEASURES[t]:
         out.append(tmdl_measure(t, name, expr, fmt))
     out.append("\n".join([
-        "\tcolumn 'Retention %'", "\t\tdataType: double", "\t\tisDataTypeInferred", "\t\tformatString: 0%", f"\t\tlineageTag: {guid(t, 'col')}",
-        "\t\tsummarizeBy: none", "\t\tisNameInferred", "\t\tsourceColumn: [Retention %]", "",
+        "\tcolumn 'Retention %'", "\t\tdataType: double", "\t\tformatString: 0%",
+        f"\t\tlineageTag: {guid(t, 'col')}", "\t\tsummarizeBy: none", "\t\tsourceColumn: Retention %", "",
         "\t\tannotation SummarizationSetBy = User", ""]))
-    out.append("\tpartition 'Retention %' = calculated\n\t\tmode: import\n\t\tsource = "
-               'SELECTCOLUMNS ( GENERATESERIES ( 0, 50, 5 ), "Retention %", [Value] / 100 )\n')
-    out.append("\tannotation PBI_Id = " + guid(t, "id").replace("-", "") + "\n")
+    m = ["let",
+         '    Source = #table(type table [#"Retention %" = number], List.Transform({0..10}, each {_ * 5 / 100}))',
+         "in",
+         "    Source"]
+    out.append("\tpartition 'Retention %' = m\n\t\tmode: import\n\t\tsource =\n"
+               + "\n".join("\t\t\t\t" + l for l in m) + "\n")
+    out.append("\tannotation PBI_ResultType = Table\n")
     return "\n".join(out)
 
 
@@ -218,7 +217,7 @@ def build_semantic_model():
         "\t\tlegacyRedirects",
         "\t\treturnErrorValuesAsNull",
         "",
-        'annotation PBI_QueryOrder = ["DataFolder","customers_scored","action_list","churn_drivers"]',
+        'annotation PBI_QueryOrder = ["DataFolder","customers_scored","action_list","churn_drivers","Retention %"]',
         "",
         "annotation __PBI_TimeIntelligenceEnabled = 0",
         "",

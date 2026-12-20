@@ -122,13 +122,12 @@ What-If Savings (display) =
     & FORMAT ( [What-If Yearly Savings] / 10000000, "0.00" ) & " Cr a year"
 
 
-// ---------- 9. Helper calculated COLUMNS (New column, not New measure) ----------
-// Sort risk bands High -> Medium -> Low  (then: select risk_band -> Sort by column -> Risk Order)
-// Risk Order = SWITCH ( customers_scored[risk_band], "High", 1, "Medium", 2, "Low", 3 )
-
-// Sort tenure groups in time order (select tenure_group -> Sort by column -> Tenure Order)
-// Tenure Order = SWITCH ( customers_scored[tenure_group],
-//     "0-6 months", 1, "7-12 months", 2, "13-24 months", 3, "25-48 months", 4, "49-72 months", 5 )
+// ---------- 9. Sort order (NO calculated columns!) ----------
+// risk_order and tenure_order are already in customers_scored.csv (made in Python).
+// Select risk_band -> Column tools -> Sort by column -> risk_order
+// Select tenure_group -> Sort by column -> tenure_order
+// ⚠️ Don't create these as DAX calculated columns: a calculated column that reads the column
+//    it sorts (e.g. SWITCH(customers_scored[risk_band], ...)) causes a CIRCULAR DEPENDENCY error.
 
 // Colour for conditional formatting in the Action List table (Format -> Cell elements -> Field value)
 Risk Colour =

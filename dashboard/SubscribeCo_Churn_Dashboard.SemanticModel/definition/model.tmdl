@@ -6,7 +6,7 @@ model Model
 		legacyRedirects
 		returnErrorValuesAsNull
 
-annotation PBI_QueryOrder = ["DataFolder","customers_scored","action_list","churn_drivers"]
+annotation PBI_QueryOrder = ["DataFolder","customers_scored","action_list","churn_drivers","Retention %"]
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 

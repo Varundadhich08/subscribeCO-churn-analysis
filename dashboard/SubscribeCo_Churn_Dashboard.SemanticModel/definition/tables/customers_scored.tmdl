@@ -310,7 +310,7 @@ table customers_scored
 		lineageTag: 1b1ad490-758c-5ed7-8c3c-76fdcad26f5a
 		summarizeBy: none
 		sourceColumn: tenure_group
-		sortByColumn: 'Tenure Order'
+		sortByColumn: tenure_order
 
 		annotation SummarizationSetBy = User
 
@@ -344,7 +344,7 @@ table customers_scored
 		lineageTag: 64c118ed-4a8f-575c-84d3-8d4a0ad14f04
 		summarizeBy: none
 		sourceColumn: risk_band
-		sortByColumn: 'Risk Order'
+		sortByColumn: risk_order
 
 		annotation SummarizationSetBy = User
 
@@ -365,19 +365,21 @@ table customers_scored
 
 		annotation SummarizationSetBy = User
 
-	column 'Risk Order' = SWITCH ( customers_scored[risk_band], "High", 1, "Medium", 2, 3 )
+	column risk_order
 		dataType: int64
-		formatString: 0
-		lineageTag: be3d530e-0dd2-55e3-966e-0882b6e61572
+		lineageTag: 9dcb69ac-b81c-5c44-ac9a-338522ae7239
 		summarizeBy: none
+		sourceColumn: risk_order
+		isHidden
 
 		annotation SummarizationSetBy = User
 
-	column 'Tenure Order' = SWITCH ( customers_scored[tenure_group], "0-6 months", 1, "7-12 months", 2, "13-24 months", 3, "25-48 months", 4, 5 )
+	column tenure_order
 		dataType: int64
-		formatString: 0
-		lineageTag: 774d98ff-165e-5a96-9aa0-afa5601a0983
+		lineageTag: d5e41982-4006-5deb-92bf-e325d941788c
 		summarizeBy: none
+		sourceColumn: tenure_order
+		isHidden
 
 		annotation SummarizationSetBy = User
 
@@ -385,9 +387,9 @@ table customers_scored
 		mode: import
 		source =
 				let
-				    Source = Csv.Document(File.Contents(DataFolder & "customers_scored.csv"), [Delimiter = ",", Columns = 31, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Source = Csv.Document(File.Contents(DataFolder & "customers_scored.csv"), [Delimiter = ",", Columns = 33, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"customer_id", type text}, {"gender", type text}, {"senior_citizen", type text}, {"partner", type text}, {"dependents", type text}, {"tenure_months", Int64.Type}, {"phone_service", type text}, {"multiple_lines", type text}, {"internet_service", type text}, {"online_security", type text}, {"online_backup", type text}, {"device_protection", type text}, {"tech_support", type text}, {"streaming_tv", type text}, {"streaming_movies", type text}, {"contract", type text}, {"paperless_billing", type text}, {"payment_method", type text}, {"monthly_charges", type number}, {"total_charges", type number}, {"churn", type text}, {"churn_flag", Int64.Type}, {"monthly_charges_inr", type number}, {"total_charges_inr", type number}, {"tenure_group", type text}, {"num_addon_services", Int64.Type}, {"persona", type text}, {"churn_probability", type number}, {"risk_band", type text}, {"expected_monthly_loss_inr", type number}, {"main_risk_reason", type text}}, "en-US")
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"customer_id", type text}, {"gender", type text}, {"senior_citizen", type text}, {"partner", type text}, {"dependents", type text}, {"tenure_months", Int64.Type}, {"phone_service", type text}, {"multiple_lines", type text}, {"internet_service", type text}, {"online_security", type text}, {"online_backup", type text}, {"device_protection", type text}, {"tech_support", type text}, {"streaming_tv", type text}, {"streaming_movies", type text}, {"contract", type text}, {"paperless_billing", type text}, {"payment_method", type text}, {"monthly_charges", type number}, {"total_charges", type number}, {"churn", type text}, {"churn_flag", Int64.Type}, {"monthly_charges_inr", type number}, {"total_charges_inr", type number}, {"tenure_group", type text}, {"num_addon_services", Int64.Type}, {"persona", type text}, {"churn_probability", type number}, {"risk_band", type text}, {"expected_monthly_loss_inr", type number}, {"main_risk_reason", type text}, {"risk_order", Int64.Type}, {"tenure_order", Int64.Type}}, "en-US")
 				in
 				    #"Changed Type"
 
