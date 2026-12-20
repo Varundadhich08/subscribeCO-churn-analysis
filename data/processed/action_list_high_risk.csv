@@ -1,0 +1,301 @@
+customer_id,persona,contract,tenure_months,payment_method,internet_service,monthly_charges_inr,churn_probability,expected_monthly_loss_inr,main_risk_reason
+3292-PBZEJ,New & Nervous,Month-to-month,11,Electronic check,Fiber optic,9469.0,0.7436,7041.15,"New customer, no contract"
+5150-ITWWB,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,8062.25,0.8592,6927.09,"New customer, no contract"
+6734-GMPVK,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,8950.5,0.7499,6711.98,"New customer, no contract"
+5956-YHHRX,Price-Sensitive Switchers,Month-to-month,21,Electronic check,Fiber optic,8869.75,0.7488,6641.67,Fiber without tech support
+8161-QYMTT,New & Nervous,Month-to-month,7,Electronic check,Fiber optic,7998.5,0.8233,6585.17,"New customer, no contract"
+3320-VEOYC,Price-Sensitive Switchers,Month-to-month,14,Electronic check,Fiber optic,8126.0,0.8091,6574.75,Fiber without tech support
+5995-SNNEW,Price-Sensitive Switchers,Month-to-month,23,Electronic check,Fiber optic,8878.25,0.7404,6573.46,Fiber without tech support
+0365-BZUWY,Price-Sensitive Switchers,Month-to-month,17,Electronic check,Fiber optic,8716.75,0.7527,6561.1,Fiber without tech support
+6350-XFYGW,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,8053.75,0.8101,6524.34,"New customer, no contract"
+7145-FEJWU,New & Nervous,Month-to-month,12,Electronic check,Fiber optic,8950.5,0.7261,6498.96,"New customer, no contract"
+5760-IFJOZ,New & Nervous,Month-to-month,3,Mailed check,Fiber optic,9175.75,0.7038,6457.89,"New customer, no contract"
+7225-CBZPL,Price-Sensitive Switchers,Month-to-month,17,Electronic check,Fiber optic,8058.0,0.7979,6429.48,Fiber without tech support
+2081-VEYEH,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,9175.75,0.7001,6423.94,"New customer, no contract"
+9094-AZPHK,Price-Sensitive Switchers,Month-to-month,15,Electronic check,Fiber optic,8512.75,0.7536,6415.21,Fiber without tech support
+4298-OYIFC,Price-Sensitive Switchers,Month-to-month,15,Electronic check,Fiber optic,8793.25,0.7233,6360.16,Manual e-check payments
+5935-FCCNB,Price-Sensitive Switchers,Month-to-month,17,Electronic check,Fiber optic,8007.0,0.7912,6335.14,Fiber without tech support
+7398-SKNQZ,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,8066.5,0.7853,6334.62,"New customer, no contract"
+3452-GWUIN,Price-Sensitive Switchers,Month-to-month,19,Electronic check,Fiber optic,8070.75,0.7831,6320.2,Fiber without tech support
+4927-WWOOZ,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,7773.25,0.8065,6269.13,"New customer, no contract"
+7668-XCFYV,Price-Sensitive Switchers,Month-to-month,17,Electronic check,Fiber optic,7866.75,0.7966,6266.65,Fiber without tech support
+0916-QOFDP,Price-Sensitive Switchers,Month-to-month,14,Electronic check,Fiber optic,8143.0,0.7692,6263.6,Fiber without tech support
+4132-KALRO,New & Nervous,Month-to-month,4,Mailed check,Fiber optic,8572.25,0.7274,6235.45,"New customer, no contract"
+4060-LDNLU,New & Nervous,Month-to-month,7,Electronic check,Fiber optic,8177.0,0.761,6222.7,"New customer, no contract"
+9290-SHCMB,Price-Sensitive Switchers,Month-to-month,13,Electronic check,Fiber optic,8232.25,0.7538,6205.47,Fiber without tech support
+3096-GKWEB,Price-Sensitive Switchers,Month-to-month,18,Electronic check,Fiber optic,8053.75,0.768,6185.28,Fiber without tech support
+3318-NMQXL,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,7820.0,0.7903,6180.15,"New customer, no contract"
+8313-NDOIA,Price-Sensitive Switchers,Month-to-month,24,Electronic check,Fiber optic,8852.75,0.6959,6160.63,Fiber without tech support
+3629-ZNKXA,Price-Sensitive Switchers,Month-to-month,17,Electronic check,Fiber optic,8653.0,0.7074,6121.13,Fiber without tech support
+4929-XIHVW,New & Nervous,Month-to-month,2,Credit card (automatic),Fiber optic,8117.5,0.7518,6102.74,"New customer, no contract"
+7577-SWIFR,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,7586.25,0.8039,6098.59,"New customer, no contract"
+7392-YYPYJ,Price-Sensitive Switchers,Month-to-month,22,Electronic check,Fiber optic,8555.25,0.7127,6097.33,Fiber without tech support
+8087-LGYHQ,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,7994.25,0.7591,6068.44,"New customer, no contract"
+2107-FBPTK,Price-Sensitive Switchers,Month-to-month,30,Electronic check,Fiber optic,8848.5,0.6848,6059.45,Fiber without tech support
+4847-TAJYI,New & Nervous,Month-to-month,6,Electronic check,Fiber optic,7594.75,0.7969,6052.26,"New customer, no contract"
+0187-QSXOE,New & Nervous,Month-to-month,7,Electronic check,Fiber optic,7565.0,0.7994,6047.46,"New customer, no contract"
+4445-ZJNMU,New & Nervous,Month-to-month,9,Credit card (automatic),Fiber optic,8440.5,0.7146,6031.58,"New customer, no contract"
+6969-MVBAI,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,7658.5,0.7869,6026.47,"New customer, no contract"
+1393-IMKZG,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,8147.25,0.738,6012.67,"New customer, no contract"
+4115-NZRKS,New & Nervous,Month-to-month,7,Electronic check,Fiber optic,7577.75,0.7918,6000.06,"New customer, no contract"
+6215-NQCPY,Price-Sensitive Switchers,Month-to-month,15,Electronic check,Fiber optic,8474.5,0.7067,5988.93,Fiber without tech support
+9919-KNPOO,Price-Sensitive Switchers,Month-to-month,21,Electronic check,Fiber optic,8015.5,0.7462,5981.17,Fiber without tech support
+5382-SOYZL,Price-Sensitive Switchers,Month-to-month,22,Electronic check,Fiber optic,8083.5,0.7392,5975.32,Fiber without tech support
+2754-SDJRD,New & Nervous,Month-to-month,8,Credit card (automatic),Fiber optic,8512.75,0.7014,5970.84,"New customer, no contract"
+0722-SVSFK,New & Nervous,Month-to-month,7,Electronic check,Fiber optic,8534.0,0.6985,5961.0,"New customer, no contract"
+1960-UYCNN,New & Nervous,Month-to-month,10,Electronic check,Fiber optic,8096.25,0.7351,5951.55,"New customer, no contract"
+3001-UNBTL,Price-Sensitive Switchers,Month-to-month,29,Electronic check,Fiber optic,8835.75,0.671,5928.79,Fiber without tech support
+7402-EYFXX,Price-Sensitive Switchers,Month-to-month,26,Electronic check,Fiber optic,7956.0,0.7437,5916.88,Fiber without tech support
+6030-REHUX,Price-Sensitive Switchers,Month-to-month,28,Electronic check,Fiber optic,9422.25,0.6251,5889.85,Manual e-check payments
+2545-EBUPK,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,7144.25,0.8239,5886.15,"New customer, no contract"
+3338-CVVEH,New & Nervous,Month-to-month,12,Electronic check,Fiber optic,8036.75,0.7322,5884.51,"New customer, no contract"
+1941-HOSAM,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,7658.5,0.7666,5871.01,"New customer, no contract"
+6851-WEFYX,Price-Sensitive Switchers,Month-to-month,35,Electronic check,Fiber optic,8568.0,0.6847,5866.51,Fiber without tech support
+8622-ZLFKO,New & Nervous,Month-to-month,6,Electronic check,Fiber optic,7713.75,0.7594,5857.82,"New customer, no contract"
+9547-ITEFG,New & Nervous,Month-to-month,9,Credit card (automatic),Fiber optic,8721.0,0.6708,5850.05,"New customer, no contract"
+5168-MSWXT,New & Nervous,Month-to-month,8,Electronic check,Fiber optic,8053.75,0.7232,5824.47,"New customer, no contract"
+6583-KQJLK,Price-Sensitive Switchers,Month-to-month,15,Electronic check,Fiber optic,8045.25,0.7239,5823.96,Fiber without tech support
+9360-OMDZZ,Price-Sensitive Switchers,Month-to-month,24,Electronic check,Fiber optic,7998.5,0.7277,5820.51,Fiber without tech support
+2985-FMWYF,Price-Sensitive Switchers,Month-to-month,23,Electronic check,Fiber optic,7947.5,0.7304,5804.85,Fiber without tech support
+4912-PIGUY,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,7191.0,0.8069,5802.42,"New customer, no contract"
+2371-JQHZZ,Price-Sensitive Switchers,Month-to-month,24,Electronic check,Fiber optic,7905.0,0.7335,5798.32,Fiber without tech support
+6630-UJZMY,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,7076.25,0.8186,5792.62,"New customer, no contract"
+3462-BJQQA,New & Nervous,Month-to-month,6,Electronic check,Fiber optic,7628.75,0.757,5774.96,"New customer, no contract"
+9402-ORRAH,Price-Sensitive Switchers,Month-to-month,15,Electronic check,Fiber optic,7777.5,0.7423,5773.24,Fiber without tech support
+4273-MBHYA,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,7594.75,0.7593,5766.69,"New customer, no contract"
+3489-HHPFY,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,7144.25,0.8058,5756.84,"New customer, no contract"
+2809-ZMYOQ,Price-Sensitive Switchers,Month-to-month,32,Electronic check,Fiber optic,8614.75,0.6638,5718.47,Fiber without tech support
+6986-IXNDM,Price-Sensitive Switchers,Month-to-month,14,Electronic check,Fiber optic,7896.5,0.7232,5710.75,Fiber without tech support
+5348-CAGXB,New & Nervous,Month-to-month,12,Electronic check,Fiber optic,7611.75,0.7486,5698.16,"New customer, no contract"
+1173-XZPYF,New & Nervous,Month-to-month,11,Electronic check,Fiber optic,7582.0,0.7508,5692.57,"New customer, no contract"
+0480-BIXDE,Price-Sensitive Switchers,Month-to-month,19,Electronic check,Fiber optic,8228.0,0.6902,5678.97,Fiber without tech support
+4566-NECEV,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,8206.75,0.6919,5678.25,"New customer, no contract"
+1104-TNLZA,Price-Sensitive Switchers,Month-to-month,28,Electronic check,Fiber optic,8993.0,0.6311,5675.48,Manual e-check payments
+2984-AFWNC,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,8109.0,0.6939,5626.84,"New customer, no contract"
+9279-CJEOJ,Price-Sensitive Switchers,Month-to-month,21,Bank transfer (automatic),Fiber optic,8109.0,0.6926,5616.29,Fiber without tech support
+8739-XNIKG,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,7140.0,0.7863,5614.18,"New customer, no contract"
+5947-SGKCL,Price-Sensitive Switchers,Month-to-month,15,Bank transfer (automatic),Fiber optic,8954.75,0.6267,5611.94,Fiber without tech support
+6116-RFVHN,Price-Sensitive Switchers,Month-to-month,34,Electronic check,Fiber optic,8538.25,0.6555,5596.82,Fiber without tech support
+7315-WYOAW,Price-Sensitive Switchers,Month-to-month,13,Electronic check,Fiber optic,8563.75,0.6512,5576.71,Manual e-check payments
+5937-EORGB,Price-Sensitive Switchers,Month-to-month,15,Electronic check,Fiber optic,8202.5,0.6797,5575.24,Fiber without tech support
+2439-LYPMQ,Price-Sensitive Switchers,Month-to-month,38,Electronic check,Fiber optic,8721.0,0.6388,5570.97,Fiber without tech support
+2215-ZAFGX,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,7267.5,0.7659,5566.18,"New customer, no contract"
+1028-FFNJK,Price-Sensitive Switchers,Month-to-month,30,Electronic check,Fiber optic,8627.5,0.6447,5562.15,Manual e-check payments
+2665-NPTGL,Price-Sensitive Switchers,Month-to-month,26,Bank transfer (automatic),Fiber optic,8338.5,0.6647,5542.6,Fiber without tech support
+6198-RTPMF,Price-Sensitive Switchers,Month-to-month,17,Electronic check,Fiber optic,7871.0,0.7015,5521.51,Fiber without tech support
+4716-HHKQH,Price-Sensitive Switchers,Month-to-month,20,Electronic check,Fiber optic,9099.25,0.6043,5498.68,Manual e-check payments
+0420-HLGXF,Price-Sensitive Switchers,Month-to-month,39,Electronic check,Fiber optic,8478.75,0.6471,5486.6,Fiber without tech support
+4853-OITSN,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,7577.75,0.7214,5466.59,"New customer, no contract"
+7858-GTZSP,New & Nervous,Month-to-month,12,Electronic check,Fiber optic,7356.75,0.7417,5456.5,"New customer, no contract"
+5429-LWCMV,New & Nervous,Month-to-month,12,Electronic check,Fiber optic,7577.75,0.7195,5452.19,"New customer, no contract"
+4813-HQMGZ,New & Nervous,Month-to-month,8,Electronic check,Fiber optic,7671.25,0.706,5415.9,"New customer, no contract"
+6507-ZJSUR,Price-Sensitive Switchers,Month-to-month,23,Electronic check,Fiber optic,7688.25,0.7004,5384.85,Fiber without tech support
+2876-GZYZC,Price-Sensitive Switchers,Month-to-month,13,Electronic check,Fiber optic,7305.75,0.7361,5377.76,Fiber without tech support
+8709-KRDVL,Price-Sensitive Switchers,Month-to-month,33,Electronic check,Fiber optic,8500.0,0.6295,5350.75,Fiber without tech support
+1666-JXLKU,Price-Sensitive Switchers,Month-to-month,37,Electronic check,Fiber optic,8504.25,0.6285,5344.92,Fiber without tech support
+2080-CAZNM,Price-Sensitive Switchers,Month-to-month,41,Electronic check,Fiber optic,8874.0,0.6021,5343.04,Fiber without tech support
+2657-VPXTA,New & Nervous,Month-to-month,10,Electronic check,Fiber optic,7552.25,0.7069,5338.69,"New customer, no contract"
+4395-PZMSN,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,7271.75,0.7321,5323.65,"New customer, no contract"
+7714-YXSMB,Price-Sensitive Switchers,Month-to-month,26,Bank transfer (automatic),Fiber optic,8542.5,0.6228,5320.27,Fiber without tech support
+2123-AGEEN,New & Nervous,Month-to-month,7,Electronic check,Fiber optic,7169.75,0.7414,5315.65,"New customer, no contract"
+9129-UXERG,Price-Sensitive Switchers,Month-to-month,18,Credit card (automatic),Fiber optic,8806.0,0.6007,5289.76,No contract commitment
+1641-RQDAY,Price-Sensitive Switchers,Month-to-month,32,Electronic check,Fiber optic,8534.0,0.6198,5289.37,Fiber without tech support
+4686-UXDML,Price-Sensitive Switchers,Month-to-month,21,Credit card (automatic),Fiber optic,8487.25,0.6221,5279.92,Fiber without tech support
+1628-BIZYP,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,7225.0,0.7302,5275.7,"New customer, no contract"
+4633-MKHYU,New & Nervous,Month-to-month,9,Mailed check,Fiber optic,7514.0,0.7009,5266.56,"New customer, no contract"
+8118-TJAFG,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,8627.5,0.6103,5265.36,"New customer, no contract"
+7379-FNIUJ,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,8517.0,0.6182,5265.21,"New customer, no contract"
+1200-TUZHR,New & Nervous,Month-to-month,8,Electronic check,Fiber optic,7242.0,0.7255,5254.07,"New customer, no contract"
+8242-SOQUO,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,7199.5,0.729,5248.44,"New customer, no contract"
+0396-YCHWO,Price-Sensitive Switchers,Month-to-month,36,Electronic check,Fiber optic,8109.0,0.6465,5242.47,Fiber without tech support
+6137-NICCO,New & Nervous,Month-to-month,6,Mailed check,Fiber optic,7994.25,0.6555,5240.23,"New customer, no contract"
+9957-YODKZ,New & Nervous,Month-to-month,6,Electronic check,Fiber optic,6868.0,0.7621,5234.1,"New customer, no contract"
+4884-ZTHVF,New & Nervous,Month-to-month,8,Electronic check,Fiber optic,7403.5,0.7058,5225.39,"New customer, no contract"
+0447-RXSGD,Price-Sensitive Switchers,Month-to-month,24,Bank transfer (automatic),Fiber optic,8470.25,0.6152,5210.9,Fiber without tech support
+8875-AKBYH,Price-Sensitive Switchers,Month-to-month,20,Electronic check,Fiber optic,7169.75,0.7266,5209.54,Fiber without tech support
+4123-DVHPH,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,7484.25,0.696,5209.04,"New customer, no contract"
+3211-AAPKX,Price-Sensitive Switchers,Month-to-month,20,Mailed check,Fiber optic,8376.75,0.6218,5208.66,No contract commitment
+0168-XZKBB,Price-Sensitive Switchers,Month-to-month,19,Electronic check,Fiber optic,7382.25,0.7001,5168.31,Fiber without tech support
+7439-DKZTW,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,6846.75,0.7545,5165.87,"New customer, no contract"
+0432-CAJZV,New & Nervous,Month-to-month,3,Mailed check,Fiber optic,7709.5,0.6657,5132.21,"New customer, no contract"
+3427-GGZZI,Price-Sensitive Switchers,Month-to-month,19,Electronic check,Fiber optic,7573.5,0.676,5119.69,Fiber without tech support
+7994-UYIVZ,New & Nervous,Month-to-month,8,Bank transfer (automatic),Fiber optic,7280.25,0.7019,5110.01,"New customer, no contract"
+9133-AYJZG,Price-Sensitive Switchers,Month-to-month,23,Credit card (automatic),Fiber optic,8389.5,0.6084,5104.17,Fiber without tech support
+8266-VBFQL,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,7684.0,0.6639,5101.41,"New customer, no contract"
+6229-LSCKB,New & Nervous,Month-to-month,6,Electronic check,Fiber optic,6774.5,0.752,5094.42,"New customer, no contract"
+4234-XTNEA,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,6795.75,0.7492,5091.38,"New customer, no contract"
+1751-NCDLI,Price-Sensitive Switchers,Month-to-month,46,Electronic check,Fiber optic,8402.25,0.6056,5088.4,Fiber without tech support
+3951-NJCVI,Price-Sensitive Switchers,Month-to-month,42,Electronic check,Fiber optic,8079.25,0.6296,5086.7,Fiber without tech support
+2789-HQBOU,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,6829.75,0.7421,5068.36,"New customer, no contract"
+6357-JJPQT,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,6842.5,0.7378,5048.4,"New customer, no contract"
+1379-FRVEB,Price-Sensitive Switchers,Month-to-month,15,Electronic check,Fiber optic,7735.0,0.65,5027.75,Fiber without tech support
+3597-MVHJT,Price-Sensitive Switchers,Month-to-month,27,Bank transfer (automatic),Fiber optic,8126.0,0.6155,5001.55,Fiber without tech support
+8800-JOOCF,New & Nervous,Month-to-month,12,Electronic check,Fiber optic,7144.25,0.6976,4983.83,"New customer, no contract"
+6833-JMZYP,Price-Sensitive Switchers,Month-to-month,15,Credit card (automatic),Fiber optic,7990.0,0.6233,4980.17,Fiber without tech support
+3644-QXEHN,Price-Sensitive Switchers,Month-to-month,13,Electronic check,Fiber optic,8245.0,0.6022,4965.14,Fiber without tech support
+2688-BHGOG,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,6761.75,0.733,4956.36,"New customer, no contract"
+9314-IJWSQ,Price-Sensitive Switchers,Month-to-month,14,Electronic check,Fiber optic,7208.0,0.6873,4954.06,Fiber without tech support
+3422-GALYP,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,6753.25,0.7333,4952.16,"New customer, no contract"
+5339-PXDVH,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,7705.25,0.6427,4952.16,"New customer, no contract"
+5628-FCGYG,Price-Sensitive Switchers,Month-to-month,21,Electronic check,Fiber optic,7148.5,0.69,4932.46,Fiber without tech support
+7426-RHZGU,New & Nervous,Month-to-month,9,Bank transfer (automatic),Fiber optic,8151.5,0.6026,4912.09,"New customer, no contract"
+4647-MUZON,Price-Sensitive Switchers,Month-to-month,18,Credit card (automatic),Fiber optic,8155.75,0.6021,4910.58,Fiber without tech support
+0674-DGMAQ,Price-Sensitive Switchers,Month-to-month,32,Electronic check,Fiber optic,7947.5,0.6176,4908.38,Fiber without tech support
+6242-MBHPK,Price-Sensitive Switchers,Month-to-month,23,Electronic check,Fiber optic,8083.5,0.6069,4905.88,Fiber without tech support
+2018-QKYGT,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,6889.25,0.7114,4901.01,"New customer, no contract"
+8035-PWSEV,New & Nervous,Month-to-month,6,Electronic check,Fiber optic,7586.25,0.6456,4897.68,"New customer, no contract"
+5091-HFAZW,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,7747.75,0.6318,4895.03,"New customer, no contract"
+0258-NOKBL,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,7684.0,0.6361,4887.79,"New customer, no contract"
+1452-VOQCH,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,6383.5,0.7629,4869.97,"New customer, no contract"
+1302-UHBDD,Price-Sensitive Switchers,Month-to-month,20,Electronic check,Fiber optic,7645.75,0.6369,4869.58,Fiber without tech support
+1197-BVMVG,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,6328.25,0.7678,4858.83,"New customer, no contract"
+2077-MPJQO,New & Nervous,Month-to-month,7,Electronic check,Fiber optic,6409.0,0.7571,4852.25,"New customer, no contract"
+9121-PHQSR,Price-Sensitive Switchers,Month-to-month,16,Credit card (automatic),Fiber optic,7229.25,0.6682,4830.58,Fiber without tech support
+0848-ZGQIJ,Price-Sensitive Switchers,Month-to-month,16,Bank transfer (automatic),Fiber optic,8045.25,0.6002,4828.76,Fiber without tech support
+0021-IKXGC,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,6128.5,0.7875,4826.19,"New customer, no contract"
+9334-GWGOW,New & Nervous,Month-to-month,7,Electronic check,Fiber optic,6362.25,0.7578,4821.31,"New customer, no contract"
+5288-AHOUP,New & Nervous,Month-to-month,11,Electronic check,Fiber optic,6672.5,0.7215,4814.21,"New customer, no contract"
+4521-YEEHE,Price-Sensitive Switchers,Month-to-month,18,Electronic check,Fiber optic,7552.25,0.6365,4807.01,Manual e-check payments
+2038-OEQZH,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,7314.25,0.6571,4806.19,"New customer, no contract"
+9208-OLGAQ,Price-Sensitive Switchers,Month-to-month,18,Electronic check,Fiber optic,7220.75,0.6654,4804.69,Fiber without tech support
+5117-IFGPS,Price-Sensitive Switchers,Month-to-month,29,Electronic check,Fiber optic,7165.5,0.669,4793.72,Fiber without tech support
+6267-DCFFZ,Price-Sensitive Switchers,Month-to-month,30,Electronic check,Fiber optic,7654.25,0.626,4791.56,Fiber without tech support
+9054-FOWNV,Price-Sensitive Switchers,Month-to-month,22,Electronic check,Fiber optic,7543.75,0.6351,4791.04,Fiber without tech support
+9741-YLNTD,New & Nervous,Month-to-month,6,Bank transfer (automatic),Fiber optic,7475.75,0.6405,4788.22,"New customer, no contract"
+6407-UTSLV,New & Nervous,Month-to-month,2,Bank transfer (automatic),Fiber optic,7123.0,0.6711,4780.25,"New customer, no contract"
+7928-VJYAB,New & Nervous,Month-to-month,11,Electronic check,Fiber optic,7701.0,0.6206,4779.24,"New customer, no contract"
+7363-QTBIW,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,6778.75,0.7034,4768.17,"New customer, no contract"
+5692-ICXLW,Price-Sensitive Switchers,Month-to-month,31,Electronic check,Fiber optic,7709.5,0.6176,4761.39,Fiber without tech support
+1754-GKYPY,Price-Sensitive Switchers,Month-to-month,22,Bank transfer (automatic),Fiber optic,7628.75,0.6238,4758.81,Fiber without tech support
+3191-CSNMG,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,6859.5,0.6937,4758.44,"New customer, no contract"
+4090-KPJIP,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,6370.75,0.7467,4757.04,"New customer, no contract"
+4749-OJKQU,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,6430.25,0.7395,4755.17,"New customer, no contract"
+4583-PARNH,Price-Sensitive Switchers,Month-to-month,16,Electronic check,Fiber optic,7781.75,0.6099,4746.09,Manual e-check payments
+1508-DFXCU,New & Nervous,Month-to-month,12,Electronic check,Fiber optic,6923.25,0.6807,4712.66,"New customer, no contract"
+1251-STYSZ,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,6821.25,0.6892,4701.21,"New customer, no contract"
+6435-SRWBJ,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,7033.75,0.6655,4680.96,"New customer, no contract"
+5216-WASFJ,Price-Sensitive Switchers,Month-to-month,31,Electronic check,Fiber optic,7212.25,0.6482,4674.98,Fiber without tech support
+6860-YRJZP,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,6294.25,0.7424,4672.85,"New customer, no contract"
+6786-OBWQR,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,6872.25,0.6794,4669.01,"New customer, no contract"
+7517-LDMPS,New & Nervous,Month-to-month,12,Electronic check,Fiber optic,7191.0,0.6491,4667.68,"New customer, no contract"
+7952-OBOYL,New & Nervous,Month-to-month,3,Mailed check,Fiber optic,7637.25,0.6081,4644.21,"New customer, no contract"
+2504-DSHIH,Price-Sensitive Switchers,Month-to-month,23,Electronic check,Fiber optic,7378.0,0.6262,4620.1,Fiber without tech support
+8734-DKSTZ,New & Nervous,Month-to-month,10,Electronic check,Fiber optic,7305.75,0.6322,4618.7,"New customer, no contract"
+2135-DQWAQ,New & Nervous,Month-to-month,5,Mailed check,Fiber optic,7250.5,0.6368,4617.12,"New customer, no contract"
+4559-UWIHT,Price-Sensitive Switchers,Month-to-month,14,Electronic check,Fiber optic,7025.25,0.6572,4616.99,Fiber without tech support
+0840-DFEZH,New & Nervous,Month-to-month,7,Electronic check,Fiber optic,6404.75,0.7206,4615.26,"New customer, no contract"
+5928-QLDHB,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,6481.25,0.7108,4606.87,"New customer, no contract"
+1219-NNDDO,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,6532.25,0.7051,4605.89,"New customer, no contract"
+1226-IENZN,Price-Sensitive Switchers,Month-to-month,16,Electronic check,Fiber optic,6693.75,0.6871,4599.28,Fiber without tech support
+2880-FPNAE,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,6307.0,0.7276,4588.97,"New customer, no contract"
+7354-OIJLX,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,6447.25,0.7114,4586.57,"New customer, no contract"
+8132-YPVBX,New & Nervous,Month-to-month,6,Mailed check,Fiber optic,7305.75,0.6277,4585.82,"New customer, no contract"
+8775-ERLNB,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,6315.5,0.7259,4584.42,"New customer, no contract"
+0928-XUTSN,Price-Sensitive Switchers,Month-to-month,13,Electronic check,Fiber optic,6842.5,0.6694,4580.37,Fiber without tech support
+3030-YDNRM,New & Nervous,Month-to-month,8,Electronic check,Fiber optic,6362.25,0.7194,4577.0,"New customer, no contract"
+5701-YVSVF,New & Nervous,Month-to-month,11,Electronic check,Fiber optic,7046.5,0.6494,4576.0,"New customer, no contract"
+3797-FKOGQ,New & Nervous,Month-to-month,11,Electronic check,Fiber optic,7327.0,0.6245,4575.71,"New customer, no contract"
+0225-ZORZP,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,7165.5,0.6384,4574.46,"New customer, no contract"
+9696-RMYBA,New & Nervous,Month-to-month,5,Mailed check,Fiber optic,6808.5,0.6716,4572.59,"New customer, no contract"
+3199-XGZCY,New & Nervous,Month-to-month,8,Electronic check,Fiber optic,6396.25,0.7141,4567.56,"New customer, no contract"
+2254-DLXRI,New & Nervous,Month-to-month,1,Mailed check,Fiber optic,6727.75,0.6776,4558.72,"New customer, no contract"
+8107-KNCIM,Price-Sensitive Switchers,Month-to-month,14,Electronic check,Fiber optic,6383.5,0.713,4551.44,Fiber without tech support
+1766-GKNMI,Price-Sensitive Switchers,Month-to-month,29,Electronic check,Fiber optic,7216.5,0.6302,4547.84,Fiber without tech support
+3295-YVUSR,New & Nervous,Month-to-month,2,Mailed check,Fiber optic,6171.0,0.7344,4531.98,"New customer, no contract"
+8714-CTZJW,New & Nervous,Month-to-month,4,Credit card (automatic),Fiber optic,7042.25,0.6434,4530.98,"New customer, no contract"
+5989-PGKJB,Price-Sensitive Switchers,Month-to-month,16,Electronic check,Fiber optic,7331.25,0.6161,4516.78,Fiber without tech support
+3904-UKFRE,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,6808.5,0.663,4514.04,"New customer, no contract"
+4612-SSVHJ,Price-Sensitive Switchers,Month-to-month,20,Electronic check,Fiber optic,6923.25,0.6489,4492.5,Fiber without tech support
+5934-RMPOV,Price-Sensitive Switchers,Month-to-month,22,Electronic check,Fiber optic,7203.75,0.623,4487.94,Fiber without tech support
+0793-TWELN,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,6812.75,0.6577,4480.75,"New customer, no contract"
+8541-QVFKM,New & Nervous,Month-to-month,8,Electronic check,Fiber optic,6247.5,0.7165,4476.33,"New customer, no contract"
+2674-MIAHT,New & Nervous,Month-to-month,4,Mailed check,Fiber optic,6825.5,0.6541,4464.56,"New customer, no contract"
+3317-VLGQT,Price-Sensitive Switchers,Month-to-month,14,Electronic check,Fiber optic,6638.5,0.6707,4452.44,Fiber without tech support
+6856-RAURS,New & Nervous,Month-to-month,2,Mailed check,Fiber optic,6366.5,0.6972,4438.72,"New customer, no contract"
+0027-KWYKW,Price-Sensitive Switchers,Month-to-month,23,Electronic check,Fiber optic,7118.75,0.6226,4432.13,Fiber without tech support
+6918-UMQCG,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,6817.0,0.6467,4408.55,"New customer, no contract"
+9050-IKDZA,New & Nervous,Month-to-month,2,Mailed check,Fiber optic,6927.5,0.636,4405.89,"New customer, no contract"
+3420-YJLQT,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,6761.75,0.6504,4397.84,"New customer, no contract"
+3878-AVSOQ,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,6056.25,0.7227,4376.85,"New customer, no contract"
+0315-LVCRK,New & Nervous,Month-to-month,11,Electronic check,Fiber optic,7208.0,0.6059,4367.33,"New customer, no contract"
+2959-FENLU,New & Nervous,Month-to-month,9,Credit card (automatic),Fiber optic,7250.5,0.6011,4358.28,"New customer, no contract"
+3365-SAIGS,Price-Sensitive Switchers,Month-to-month,17,Electronic check,Fiber optic,7101.75,0.6132,4354.79,Fiber without tech support
+9603-OAIHC,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,5954.25,0.729,4340.65,"New customer, no contract"
+3370-HXOPH,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,6468.5,0.6696,4331.31,"New customer, no contract"
+9605-WGJVW,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,5967.0,0.7242,4321.3,"New customer, no contract"
+4299-SIMNS,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,6897.75,0.6239,4303.51,"New customer, no contract"
+7823-JSOAG,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,6332.5,0.6772,4288.37,"New customer, no contract"
+4301-VVZKA,Price-Sensitive Switchers,Month-to-month,16,Electronic check,Fiber optic,6409.0,0.6678,4279.93,Fiber without tech support
+9799-CAYJJ,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,5890.5,0.7233,4260.6,"New customer, no contract"
+7044-YAACC,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,5967.0,0.7135,4257.45,"New customer, no contract"
+0644-OQMDK,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,6005.25,0.7083,4253.52,"New customer, no contract"
+0921-OHLVP,Price-Sensitive Switchers,Month-to-month,22,Electronic check,Fiber optic,7059.25,0.6006,4239.79,Fiber without tech support
+4770-UEZOX,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,6353.75,0.665,4225.24,"New customer, no contract"
+6496-JDSSB,New & Nervous,Month-to-month,8,Bank transfer (automatic),Fiber optic,6800.0,0.621,4222.8,"New customer, no contract"
+5271-DBYSJ,New & Nervous,Month-to-month,11,Credit card (automatic),Fiber optic,6727.75,0.6276,4222.34,"New customer, no contract"
+5599-HVLTW,Price-Sensitive Switchers,Month-to-month,14,Bank transfer (automatic),Fiber optic,6829.75,0.6176,4218.05,Fiber without tech support
+6198-ZFIOJ,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,6426.0,0.6558,4214.17,"New customer, no contract"
+8873-GLDMH,New & Nervous,Month-to-month,6,Mailed check,Fiber optic,6277.25,0.6705,4208.9,"New customer, no contract"
+3855-ONCAR,New & Nervous,Month-to-month,4,Mailed check,Fiber optic,6706.5,0.6265,4201.62,"New customer, no contract"
+0620-DLSLK,Price-Sensitive Switchers,Month-to-month,13,Mailed check,Fiber optic,6961.5,0.603,4197.78,Fiber without tech support
+7465-ZZRVX,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,5979.75,0.6992,4181.04,"New customer, no contract"
+1475-VWVDO,New & Nervous,Month-to-month,7,Electronic check,Fiber optic,6366.5,0.6565,4179.61,"New customer, no contract"
+5542-TBBWB,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,5941.5,0.6998,4157.86,"New customer, no contract"
+8325-QRPZR,New & Nervous,Month-to-month,7,Electronic check,Fiber optic,6387.75,0.6509,4157.79,"New customer, no contract"
+1640-PLFMP,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,5971.25,0.6944,4146.44,"New customer, no contract"
+2799-ARNLO,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,5894.75,0.7032,4145.19,"New customer, no contract"
+7278-CKDNC,Price-Sensitive Switchers,Month-to-month,24,Electronic check,Fiber optic,6842.5,0.6056,4143.82,Fiber without tech support
+7321-VGNKU,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,5979.75,0.692,4137.99,"New customer, no contract"
+9717-QEBGU,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,5975.5,0.6923,4136.84,"New customer, no contract"
+2897-DOVND,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,5933.0,0.6931,4112.16,"New customer, no contract"
+1689-YQBYY,New & Nervous,Month-to-month,12,Electronic check,Fiber optic,6511.0,0.6313,4110.39,"New customer, no contract"
+5652-MSDEY,New & Nervous,Month-to-month,10,Mailed check,Fiber optic,6438.75,0.638,4107.92,"New customer, no contract"
+7394-LWLYN,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,5962.75,0.6876,4099.99,"New customer, no contract"
+9903-LYSAB,Price-Sensitive Switchers,Month-to-month,18,Electronic check,Fiber optic,6217.75,0.6566,4082.57,Fiber without tech support
+5399-ZIMKF,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,6345.25,0.643,4080.0,"New customer, no contract"
+4482-EWFMI,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,5924.5,0.6882,4077.24,"New customer, no contract"
+4059-IIEBK,New & Nervous,Month-to-month,7,Bank transfer (automatic),Fiber optic,6676.75,0.6106,4076.82,"New customer, no contract"
+9355-NPPFS,Price-Sensitive Switchers,Month-to-month,26,Electronic check,Fiber optic,6698.0,0.6073,4067.7,Fiber without tech support
+7801-KICAO,Price-Sensitive Switchers,Month-to-month,18,Electronic check,Fiber optic,6302.75,0.6447,4063.38,Fiber without tech support
+9633-XQABV,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,5971.25,0.6803,4062.24,"New customer, no contract"
+6077-BDPXA,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,5962.75,0.6805,4057.65,"New customer, no contract"
+7245-NIIWQ,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,5937.25,0.6809,4042.67,"New customer, no contract"
+1016-DJTSV,New & Nervous,Month-to-month,8,Electronic check,Fiber optic,5924.5,0.682,4040.51,"New customer, no contract"
+6339-YPSAH,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,6273.0,0.6434,4036.05,"New customer, no contract"
+8309-IEYJD,New & Nervous,Month-to-month,1,Mailed check,Fiber optic,6001.0,0.6643,3986.46,"New customer, no contract"
+9494-MRNYX,New & Nervous,Month-to-month,10,Electronic check,Fiber optic,6379.25,0.6243,3982.57,"New customer, no contract"
+4854-CIDCF,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,6277.25,0.6318,3965.97,"New customer, no contract"
+7206-PQBBZ,New & Nervous,Month-to-month,11,Electronic check,Fiber optic,5967.0,0.6645,3965.07,"New customer, no contract"
+0018-NYROU,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,5860.75,0.6728,3943.11,"New customer, no contract"
+5405-ZMYXQ,New & Nervous,Month-to-month,8,Credit card (automatic),Fiber optic,6341.0,0.6212,3939.03,"New customer, no contract"
+8224-DWCKX,New & Nervous,Month-to-month,12,Credit card (automatic),Fiber optic,6230.5,0.6318,3936.43,"New customer, no contract"
+0491-KAPQG,Price-Sensitive Switchers,Month-to-month,21,Electronic check,Fiber optic,6264.5,0.6281,3934.73,Fiber without tech support
+5043-TRZWM,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,6421.75,0.6106,3921.12,"New customer, no contract"
+2800-VEQXM,New & Nervous,Month-to-month,3,Mailed check,Fiber optic,6353.75,0.6169,3919.63,"New customer, no contract"
+0196-JTUQI,New & Nervous,Month-to-month,9,Credit card (automatic),Fiber optic,6392.0,0.6125,3915.1,"New customer, no contract"
+3453-RTHJQ,New & Nervous,Month-to-month,6,Electronic check,Fiber optic,5873.5,0.6656,3909.4,"New customer, no contract"
+5879-SESNB,New & Nervous,Month-to-month,11,Electronic check,Fiber optic,6396.25,0.6108,3906.83,"New customer, no contract"
+4291-SHSBH,New & Nervous,Month-to-month,7,Electronic check,Fiber optic,5911.75,0.6576,3887.57,"New customer, no contract"
+0508-OOLTO,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,6090.25,0.6371,3880.1,"New customer, no contract"
+3420-ZDBMA,New & Nervous,Month-to-month,5,Mailed check,Fiber optic,6073.25,0.6386,3878.38,"New customer, no contract"
+5119-NZPTV,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,5958.5,0.6484,3863.49,"New customer, no contract"
+3703-KBKZP,Price-Sensitive Switchers,Month-to-month,16,Bank transfer (automatic),Fiber optic,6328.25,0.6097,3858.33,Fiber without tech support
+8270-RKSAP,New & Nervous,Month-to-month,9,Electronic check,Fiber optic,5992.5,0.6412,3842.39,"New customer, no contract"
+9617-INGJY,New & Nervous,Month-to-month,1,Mailed check,Fiber optic,6001.0,0.6369,3822.04,"New customer, no contract"
+3411-WLRSQ,New & Nervous,Month-to-month,3,Bank transfer (automatic),Fiber optic,6341.0,0.6026,3821.09,"New customer, no contract"
+5032-MIYKT,New & Nervous,Month-to-month,1,Mailed check,Fiber optic,6009.5,0.6313,3793.8,"New customer, no contract"
+1658-TJVOA,New & Nervous,Month-to-month,6,Electronic check,Fiber optic,6298.5,0.6023,3793.59,"New customer, no contract"
+0455-XFASS,New & Nervous,Month-to-month,3,Electronic check,Fiber optic,5911.75,0.6329,3741.55,"New customer, no contract"
+4029-HPFVY,New & Nervous,Month-to-month,3,Mailed check,Fiber optic,5975.5,0.6221,3717.36,"New customer, no contract"
+3223-DWFIO,New & Nervous,Month-to-month,4,Electronic check,Fiber optic,5894.75,0.6294,3710.16,"New customer, no contract"
+6705-LXORM,New & Nervous,Month-to-month,5,Electronic check,Fiber optic,5954.25,0.6203,3693.42,"New customer, no contract"
+4983-CCWMC,New & Nervous,Month-to-month,3,Mailed check,Fiber optic,5916.0,0.6232,3686.85,"New customer, no contract"
+7326-RIGQZ,New & Nervous,Month-to-month,6,Electronic check,Fiber optic,5933.0,0.6149,3648.2,"New customer, no contract"
+2262-SLNVK,New & Nervous,Month-to-month,1,Electronic check,Fiber optic,5958.5,0.6118,3645.41,"New customer, no contract"
+9506-UXUSK,Steady Basics,Month-to-month,13,Electronic check,Fiber optic,5962.75,0.6112,3644.43,Fiber without tech support
+5442-BHQNG,New & Nervous,Month-to-month,2,Electronic check,Fiber optic,5979.75,0.6036,3609.38,"New customer, no contract"
+0411-EZJZE,New & Nervous,Month-to-month,3,Electronic check,DSL,5121.25,0.6101,3124.47,"New customer, no contract"
+2235-DWLJU,New & Nervous,Month-to-month,6,Electronic check,DSL,3774.0,0.7135,2692.75,"New customer, no contract"
+1636-NTNCO,New & Nervous,Month-to-month,4,Credit card (automatic),DSL,4330.75,0.6073,2630.06,"New customer, no contract"
+8648-PFRMP,Steady Basics,Month-to-month,14,Electronic check,DSL,3939.75,0.6542,2577.38,Manual e-check payments
+0928-JMXNP,New & Nervous,Month-to-month,4,Electronic check,DSL,2541.5,0.6125,1556.67,"New customer, no contract"
