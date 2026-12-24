@@ -10,7 +10,12 @@ annotation PBI_QueryOrder = ["DataFolder","customers_scored","action_list","chur
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 
+annotation PBI_ProTooling = ["DevMode"]
+
 ref table customers_scored
 ref table action_list
 ref table churn_drivers
 ref table 'Retention %'
+
+ref cultureInfo en-US
+

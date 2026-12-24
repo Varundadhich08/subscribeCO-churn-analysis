@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "paymentChurn",
   "position": {
     "x": 16,
     "y": 140,
     "z": 1600,
     "height": 280,
-    "width": 405.3333333333333,
+    "width": 405.33333333333331,
     "tabOrder": 1600
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "customers_scored.payment_method",
-              "nativeQueryRef": "payment_method"
+              "nativeQueryRef": "payment_method",
+              "active": true
             }
           ]
         },
@@ -65,8 +66,7 @@
             },
             "direction": "Descending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
     "objects": {

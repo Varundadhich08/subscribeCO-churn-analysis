@@ -2,3 +2,4 @@ expression DataFolder = "C:\Users\HP\Desktop\churn customer\data\processed\" met
 	lineageTag: 2ac25c1e-46a0-5d17-941e-4bf1ffec0a3a
 
 	annotation PBI_ResultType = Text
+

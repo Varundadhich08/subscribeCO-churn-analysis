@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "kpiClv",
   "position": {
-    "x": 964.0,
+    "x": 964,
     "y": 72,
     "z": 1400,
     "height": 110,
-    "width": 300.0,
+    "width": 300,
     "tabOrder": 1400
   },
   "visual": {
@@ -97,7 +97,6 @@
           }
         }
       ]
-    },
-    "visualContainerObjects": {}
+    }
   }
 }

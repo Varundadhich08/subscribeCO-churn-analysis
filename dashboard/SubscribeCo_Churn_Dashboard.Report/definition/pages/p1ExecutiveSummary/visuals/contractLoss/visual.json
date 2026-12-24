@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "contractLoss",
   "position": {
-    "x": 858.6666666666666,
+    "x": 858.66666666666663,
     "y": 280,
     "z": 1900,
     "height": 424,
-    "width": 405.3333333333333,
+    "width": 405.33333333333331,
     "tabOrder": 1900
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "customers_scored.contract",
-              "nativeQueryRef": "contract"
+              "nativeQueryRef": "contract",
+              "active": true
             }
           ]
         },
@@ -65,8 +66,7 @@
             },
             "direction": "Descending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
     "objects": {

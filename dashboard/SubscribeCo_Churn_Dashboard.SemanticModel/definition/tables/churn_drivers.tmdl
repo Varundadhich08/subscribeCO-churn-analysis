@@ -6,7 +6,7 @@ table churn_drivers
 		lineageTag: 73824358-3341-5029-b929-e3ca43a4062c
 
 	measure 'Odds Ratio' = MAX ( churn_drivers[odds_ratio] )
-		formatString: "0.00""x"""
+		formatString: 0.00"x"
 		lineageTag: 5c9be752-af8f-51ba-ad88-73e583f75540
 
 	measure 'Factor Colour' = IF ( SUM ( churn_drivers[coefficient] ) > 0, "#F47230", "#257DE0" )
@@ -56,10 +56,10 @@ table churn_drivers
 
 	column importance_rank
 		dataType: int64
+		isHidden
 		lineageTag: 4db27d54-0d72-5a51-9d63-ddfbdd3762ad
 		summarizeBy: none
 		sourceColumn: importance_rank
-		isHidden
 
 		annotation SummarizationSetBy = User
 
@@ -74,3 +74,4 @@ table churn_drivers
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
+

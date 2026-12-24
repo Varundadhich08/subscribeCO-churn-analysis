@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "whatIfSavings",
   "position": {
-    "x": 964.0,
-    "y": 128,
+    "x": 16.513852515506549,
+    "y": 605.93135768435559,
     "z": 1500,
-    "height": 54,
-    "width": 300.0,
+    "height": 97.812818745692624,
+    "width": 1247.4310130944177,
     "tabOrder": 1500
   },
   "visual": {
@@ -97,7 +97,6 @@
           }
         }
       ]
-    },
-    "visualContainerObjects": {}
+    }
   }
 }

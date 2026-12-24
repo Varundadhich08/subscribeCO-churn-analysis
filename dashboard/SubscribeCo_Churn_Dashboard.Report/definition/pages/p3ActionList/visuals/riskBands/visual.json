@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "riskBands",
   "position": {
-    "x": 16,
-    "y": 198,
+    "x": 16.513852515506549,
+    "y": 198.16623018607856,
     "z": 1600,
-    "height": 506,
-    "width": 300,
+    "height": 393.79186767746381,
+    "width": 278.194900068918,
     "tabOrder": 1600
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "customers_scored.risk_band",
-              "nativeQueryRef": "risk_band"
+              "nativeQueryRef": "risk_band",
+              "active": true
             }
           ]
         },

@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "slicer2",
   "position": {
-    "x": 508,
-    "y": 66,
+    "x": 508.118538938663,
+    "y": 55.893039283252932,
     "z": 1300,
-    "height": 62,
-    "width": 230,
+    "height": 72.406891798759474,
+    "width": 235.00482425913165,
     "tabOrder": 1300
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "customers_scored.payment_method",
-              "nativeQueryRef": "payment_method"
+              "nativeQueryRef": "payment_method",
+              "active": true
             }
           ]
         }
@@ -67,7 +68,6 @@
           }
         }
       ]
-    },
-    "visualContainerObjects": {}
+    }
   }
 }

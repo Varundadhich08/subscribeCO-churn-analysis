@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "actionTable",
   "position": {
-    "x": 332,
-    "y": 198,
+    "x": 303.60082701585117,
+    "y": 198.16623018607856,
     "z": 1700,
-    "height": 506,
-    "width": 932,
+    "height": 393.79186767746381,
+    "width": 960.344038594073,
     "tabOrder": 1700
   },
   "visual": {
@@ -178,13 +178,12 @@
                     "Entity": "action_list"
                   }
                 },
-                "Property": "expected_monthly_loss_inr"
+                "Property": "customer_id"
               }
             },
             "direction": "Descending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
     "objects": {

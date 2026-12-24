@@ -367,19 +367,19 @@ table customers_scored
 
 	column risk_order
 		dataType: int64
+		isHidden
 		lineageTag: 9dcb69ac-b81c-5c44-ac9a-338522ae7239
 		summarizeBy: none
 		sourceColumn: risk_order
-		isHidden
 
 		annotation SummarizationSetBy = User
 
 	column tenure_order
 		dataType: int64
+		isHidden
 		lineageTag: d5e41982-4006-5deb-92bf-e325d941788c
 		summarizeBy: none
 		sourceColumn: tenure_order
-		isHidden
 
 		annotation SummarizationSetBy = User
 
@@ -394,3 +394,4 @@ table customers_scored
 				    #"Changed Type"
 
 	annotation PBI_ResultType = Table
+

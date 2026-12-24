@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "techSupport",
   "position": {
-    "x": 437.3333333333333,
+    "x": 437.33333333333331,
     "y": 140,
     "z": 1700,
     "height": 280,
-    "width": 405.3333333333333,
+    "width": 405.33333333333331,
     "tabOrder": 1700
   },
   "visual": {
@@ -27,25 +27,8 @@
                 }
               },
               "queryRef": "customers_scored.internet_service",
-              "nativeQueryRef": "internet_service"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "customers_scored"
-                    }
-                  },
-                  "Property": "Churn Rate (Internet)"
-                }
-              },
-              "queryRef": "customers_scored.Churn Rate (Internet)",
-              "nativeQueryRef": "Churn Rate (Internet)"
+              "nativeQueryRef": "internet_service",
+              "active": true
             }
           ]
         },
@@ -64,6 +47,24 @@
               },
               "queryRef": "customers_scored.tech_support",
               "nativeQueryRef": "tech_support"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "customers_scored"
+                    }
+                  },
+                  "Property": "Churn Rate (Internet)"
+                }
+              },
+              "queryRef": "customers_scored.Churn Rate (Internet)",
+              "nativeQueryRef": "Churn Rate (Internet)"
             }
           ]
         }

@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "drivers",
   "position": {
-    "x": 648.0,
+    "x": 648,
     "y": 432,
     "z": 2000,
     "height": 272,
-    "width": 616.0,
+    "width": 616,
     "tabOrder": 2000
   },
   "visual": {
@@ -27,25 +27,8 @@
                 }
               },
               "queryRef": "churn_drivers.factor",
-              "nativeQueryRef": "factor"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "churn_drivers"
-                    }
-                  },
-                  "Property": "Factor Weight (Top 8)"
-                }
-              },
-              "queryRef": "churn_drivers.Factor Weight (Top 8)",
-              "nativeQueryRef": "Factor Weight (Top 8)"
+              "nativeQueryRef": "factor",
+              "active": true
             }
           ]
         },
@@ -66,6 +49,24 @@
               "nativeQueryRef": "Odds Ratio"
             }
           ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "churn_drivers"
+                    }
+                  },
+                  "Property": "Factor Weight (Top 8)"
+                }
+              },
+              "queryRef": "churn_drivers.Factor Weight (Top 8)",
+              "nativeQueryRef": "Factor Weight (Top 8)"
+            }
+          ]
         }
       },
       "sortDefinition": {
@@ -83,8 +84,7 @@
             },
             "direction": "Descending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
     "objects": {
