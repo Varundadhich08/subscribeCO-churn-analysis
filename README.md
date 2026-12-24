@@ -1,3 +1,4 @@
+
 # SubscribeCo: Customer Churn & Retention Analysis
 
 **An end-to-end analytics case study: from a worried stakeholder to a costed retention plan.**
@@ -157,4 +158,5 @@ For PostgreSQL: create a database `subscribeco`, then run `sql/00_create_table.s
 **Data:** IBM Telco Customer Churn sample dataset (also on Kaggle as "Telco Customer Churn"), used here as a fictional company's data.
 
 ---
-*Author: [Your Name] · [LinkedIn] · [Email]*
+*Author: [varun dadhich]  · [varun.dadhich08@gmail.com]*
+
