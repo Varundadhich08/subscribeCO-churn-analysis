@@ -1,0 +1,397 @@
+table customers_scored
+	lineageTag: c9917d39-bd7d-582e-8242-618f88548a24
+
+	measure 'Total Customers' = COUNTROWS ( customers_scored )
+		formatString: #,0
+		lineageTag: 27cef256-06cf-5c27-b098-11de138dba94
+
+	measure 'Churned Customers' = CALCULATE ( [Total Customers], customers_scored[churn] = "Yes" )
+		formatString: #,0
+		lineageTag: 57089bca-dad4-5252-8cbe-17cbb1b08884
+
+	measure 'Active Customers' = CALCULATE ( [Total Customers], customers_scored[churn] = "No" )
+		formatString: #,0
+		lineageTag: 3fcfd09c-1ace-57ed-b433-8882915fdf5d
+
+	measure 'Churn Rate' = DIVIDE ( [Churned Customers], [Total Customers] )
+		formatString: 0.0%
+		lineageTag: 894220b8-2cd7-5121-9b72-2255b497058a
+
+	measure 'Company Churn Rate' = CALCULATE ( [Churn Rate], ALL ( customers_scored ) )
+		formatString: 0.0%
+		lineageTag: 8664cd40-7cc0-5cee-a4d4-7ba4de37d547
+
+	measure 'Churn Rate (Internet)' = CALCULATE ( [Churn Rate], customers_scored[internet_service] <> "No" )
+		formatString: 0.0%
+		lineageTag: 8b6ae802-22c2-5824-840e-3ca2941fd6db
+
+	measure 'Monthly Revenue' = SUM ( customers_scored[monthly_charges_inr] )
+		formatString: ₹#,0
+		lineageTag: 36f25be2-262d-51ff-9e73-7a14510faee8
+
+	measure 'Monthly Revenue Lost' = CALCULATE ( [Monthly Revenue], customers_scored[churn] = "Yes" )
+		formatString: ₹#,0
+		lineageTag: 11bc1ecf-34cd-5637-924b-96fd72dbfd16
+
+	measure 'Yearly Revenue Lost' = [Monthly Revenue Lost] * 12
+		formatString: ₹#,0
+		lineageTag: 5a19b3f5-0773-54f7-8eb8-94565737e6ab
+
+	measure '% Revenue Lost' = DIVIDE ( [Monthly Revenue Lost], [Monthly Revenue] )
+		formatString: 0.0%
+		lineageTag: 7e067807-7d69-5a97-8a95-dcbe191ce637
+
+	measure 'Monthly Revenue Lost (L)' = [Monthly Revenue Lost] / 100000
+		formatString: """₹""#,0.0"" L"""
+		lineageTag: 8f4463a6-ebbd-5825-98c7-b4bb193e4f4e
+
+	measure 'Monthly Revenue Lost (display)' = "₹" & FORMAT ( [Monthly Revenue Lost] / 10000000, "0.00" ) & " Cr"
+		lineageTag: 4f0a5660-3e4f-5156-9b53-f937dab809de
+
+	measure 'Yearly Revenue Lost (display)' = "₹" & FORMAT ( [Yearly Revenue Lost] / 10000000, "0.00" ) & " Cr a year"
+		lineageTag: 19f4343c-00f9-58ef-a91f-262c9c4ce2d5
+
+	measure 'Avg Tenure (months)' = AVERAGE ( customers_scored[tenure_months] )
+		formatString: 0.0
+		lineageTag: 16c00d0e-f8bb-57b4-8d8c-82c342f43201
+
+	measure 'Avg Tenure (display)' = FORMAT ( [Avg Tenure (months)], "0.0" ) & " months"
+		lineageTag: c0097caf-9e85-531f-b1cf-1ad09e9b55e1
+
+	measure 'Avg Tenure - Churned' = CALCULATE ( [Avg Tenure (months)], customers_scored[churn] = "Yes" )
+		formatString: 0.0
+		lineageTag: 15268f45-8fa9-552c-b533-63d79bf3414c
+
+	measure 'Avg Tenure - Stayed' = CALCULATE ( [Avg Tenure (months)], customers_scored[churn] = "No" )
+		formatString: 0.0
+		lineageTag: c58a81d0-d77c-528a-bed0-097faa102343
+
+	measure 'Avg CLV' = AVERAGE ( customers_scored[total_charges_inr] )
+		formatString: ₹#,0
+		lineageTag: c841afe6-0888-5d20-948c-70e6a6c3c208
+
+	measure 'Avg CLV (display)' = "₹" & FORMAT ( [Avg CLV] / 100000, "0.00" ) & " L"
+		lineageTag: a18a32d5-e249-5a4a-8c4d-c668690e0268
+
+	measure 'Simple CLV' = AVERAGE ( customers_scored[monthly_charges_inr] ) * [Avg Tenure (months)]
+		formatString: ₹#,0
+		lineageTag: dd267e7c-4180-5372-9d29-73cff8179423
+
+	measure 'High Risk Active Customers' = CALCULATE ( [Total Customers], customers_scored[risk_band] = "High", customers_scored[churn] = "No" )
+		formatString: #,0
+		lineageTag: 36f44c7c-4356-5bec-ac55-c04ff13ec011
+
+	measure 'Medium Risk Active Customers' = CALCULATE ( [Total Customers], customers_scored[risk_band] = "Medium", customers_scored[churn] = "No" )
+		formatString: #,0
+		lineageTag: cca906bc-a44d-520e-bcdc-0b0c03298340
+
+	measure 'Yearly Revenue at Risk (High)' = CALCULATE ( [Monthly Revenue], customers_scored[risk_band] = "High", customers_scored[churn] = "No" ) * 12
+		formatString: ₹#,0
+		lineageTag: 6679e402-736a-544b-99e0-30b71a6aa872
+
+	measure 'Yearly Revenue at Risk (display)' = "₹" & FORMAT ( [Yearly Revenue at Risk (High)] / 10000000, "0.00" ) & " Cr"
+		lineageTag: a1fd94ff-5946-5b44-baf0-08d520531a7d
+
+	measure 'Month-to-Month Revenue Lost' = CALCULATE ( [Monthly Revenue Lost], customers_scored[contract] = "Month-to-month" )
+		formatString: ₹#,0
+		lineageTag: e45606e1-0ffd-5aec-9deb-74aa49a34b2e
+
+	measure 'What-If Yearly Savings' = [Month-to-Month Revenue Lost] * [Retention % Value] * 12
+		formatString: ₹#,0
+		lineageTag: cfefb0fd-8d70-52c0-90b4-3dd2fbfdc81f
+
+	measure 'What-If Savings (display)' = "Keep " & FORMAT ( [Retention % Value], "0%" ) & " → save ₹" & FORMAT ( [What-If Yearly Savings] / 10000000, "0.00" ) & " Cr / year"
+		lineageTag: 12a04976-31ab-58a4-8b08-002d5f1a5f5e
+
+	measure 'Bar Colour' = IF ( [Churn Rate] > [Company Churn Rate], "#F47230", "#B8C4D6" )
+		lineageTag: 9b5996d5-4de0-5439-8620-68715b882fe8
+
+	measure 'Risk Colour' = SWITCH ( SELECTEDVALUE ( customers_scored[risk_band] ), "High", "#F47230", "Medium", "#F2A600", "#B8C4D6" )
+		lineageTag: 8c7b0455-fc9b-548e-b29f-201172304703
+
+	column customer_id
+		dataType: string
+		lineageTag: 8026768e-d815-5443-a479-478960362605
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = User
+
+	column gender
+		dataType: string
+		lineageTag: 012abba7-8462-5713-bd95-b00c0590aa46
+		summarizeBy: none
+		sourceColumn: gender
+
+		annotation SummarizationSetBy = User
+
+	column senior_citizen
+		dataType: string
+		lineageTag: e30a5d87-477a-5894-a584-8afcaa981e4b
+		summarizeBy: none
+		sourceColumn: senior_citizen
+
+		annotation SummarizationSetBy = User
+
+	column partner
+		dataType: string
+		lineageTag: f20b2d8a-8b20-5ead-ba2d-12ec7101c18a
+		summarizeBy: none
+		sourceColumn: partner
+
+		annotation SummarizationSetBy = User
+
+	column dependents
+		dataType: string
+		lineageTag: 496b9b4e-14f4-5915-a742-11750eb5edd1
+		summarizeBy: none
+		sourceColumn: dependents
+
+		annotation SummarizationSetBy = User
+
+	column tenure_months
+		dataType: int64
+		lineageTag: e9e85897-ef99-510c-92f6-7b25c06e328c
+		summarizeBy: none
+		sourceColumn: tenure_months
+
+		annotation SummarizationSetBy = User
+
+	column phone_service
+		dataType: string
+		lineageTag: 55997e69-20a8-5976-be79-64f28e9ad8aa
+		summarizeBy: none
+		sourceColumn: phone_service
+
+		annotation SummarizationSetBy = User
+
+	column multiple_lines
+		dataType: string
+		lineageTag: ad963a6a-45e6-58c2-976f-fbd16874a82e
+		summarizeBy: none
+		sourceColumn: multiple_lines
+
+		annotation SummarizationSetBy = User
+
+	column internet_service
+		dataType: string
+		lineageTag: e9f0fde2-3c00-55dd-adfb-f0970b95954d
+		summarizeBy: none
+		sourceColumn: internet_service
+
+		annotation SummarizationSetBy = User
+
+	column online_security
+		dataType: string
+		lineageTag: f48dd108-9a13-53cd-a08c-dc968e18c7c9
+		summarizeBy: none
+		sourceColumn: online_security
+
+		annotation SummarizationSetBy = User
+
+	column online_backup
+		dataType: string
+		lineageTag: f64db3e2-d1d0-58ea-9929-14f77b927a93
+		summarizeBy: none
+		sourceColumn: online_backup
+
+		annotation SummarizationSetBy = User
+
+	column device_protection
+		dataType: string
+		lineageTag: c79d9bc9-4b16-5c86-80df-61139293e0fd
+		summarizeBy: none
+		sourceColumn: device_protection
+
+		annotation SummarizationSetBy = User
+
+	column tech_support
+		dataType: string
+		lineageTag: e379c5f7-140f-5a3b-8065-d57aa42e9153
+		summarizeBy: none
+		sourceColumn: tech_support
+
+		annotation SummarizationSetBy = User
+
+	column streaming_tv
+		dataType: string
+		lineageTag: 50048253-9993-5a08-8d82-606c04d11379
+		summarizeBy: none
+		sourceColumn: streaming_tv
+
+		annotation SummarizationSetBy = User
+
+	column streaming_movies
+		dataType: string
+		lineageTag: f8b23bd4-046f-5897-abb0-e354f9665273
+		summarizeBy: none
+		sourceColumn: streaming_movies
+
+		annotation SummarizationSetBy = User
+
+	column contract
+		dataType: string
+		lineageTag: d9f59268-1795-531a-9919-68e3878faee9
+		summarizeBy: none
+		sourceColumn: contract
+
+		annotation SummarizationSetBy = User
+
+	column paperless_billing
+		dataType: string
+		lineageTag: 4aa9553e-44fb-55a9-b6c4-43083d1991a5
+		summarizeBy: none
+		sourceColumn: paperless_billing
+
+		annotation SummarizationSetBy = User
+
+	column payment_method
+		dataType: string
+		lineageTag: c357e2a7-f654-51ee-9889-cdf53bb74c58
+		summarizeBy: none
+		sourceColumn: payment_method
+
+		annotation SummarizationSetBy = User
+
+	column monthly_charges
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: 74cd6e96-4c0d-5718-85d3-7ec16b2fb1b0
+		summarizeBy: none
+		sourceColumn: monthly_charges
+
+		annotation SummarizationSetBy = User
+
+	column total_charges
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: bd4538d7-a133-5a7f-a0bf-d72535e9e136
+		summarizeBy: none
+		sourceColumn: total_charges
+
+		annotation SummarizationSetBy = User
+
+	column churn
+		dataType: string
+		lineageTag: 4636f8a4-fc75-59ae-ab7b-6bcf9dff69fb
+		summarizeBy: none
+		sourceColumn: churn
+
+		annotation SummarizationSetBy = User
+
+	column churn_flag
+		dataType: int64
+		lineageTag: 9333c99b-2882-532c-885b-c6a330a41150
+		summarizeBy: none
+		sourceColumn: churn_flag
+
+		annotation SummarizationSetBy = User
+
+	column monthly_charges_inr
+		dataType: double
+		formatString: ₹#,0
+		lineageTag: 37cac2f5-92ba-5ce3-869e-7ad73a54b8a5
+		summarizeBy: none
+		sourceColumn: monthly_charges_inr
+
+		annotation SummarizationSetBy = User
+
+	column total_charges_inr
+		dataType: double
+		formatString: ₹#,0
+		lineageTag: 10403f4e-c2d5-52e2-87cc-884b651bd383
+		summarizeBy: none
+		sourceColumn: total_charges_inr
+
+		annotation SummarizationSetBy = User
+
+	column tenure_group
+		dataType: string
+		lineageTag: 1b1ad490-758c-5ed7-8c3c-76fdcad26f5a
+		summarizeBy: none
+		sourceColumn: tenure_group
+		sortByColumn: tenure_order
+
+		annotation SummarizationSetBy = User
+
+	column num_addon_services
+		dataType: int64
+		lineageTag: c8bab6dd-92b9-52d8-9ec1-13a15eccdcf1
+		summarizeBy: none
+		sourceColumn: num_addon_services
+
+		annotation SummarizationSetBy = User
+
+	column persona
+		dataType: string
+		lineageTag: a70a21c0-3809-5799-9fe6-d537cbfd429f
+		summarizeBy: none
+		sourceColumn: persona
+
+		annotation SummarizationSetBy = User
+
+	column churn_probability
+		dataType: double
+		formatString: 0.0%
+		lineageTag: d3e8b2ce-8ad5-55b3-bce8-f23db620538f
+		summarizeBy: none
+		sourceColumn: churn_probability
+
+		annotation SummarizationSetBy = User
+
+	column risk_band
+		dataType: string
+		lineageTag: 64c118ed-4a8f-575c-84d3-8d4a0ad14f04
+		summarizeBy: none
+		sourceColumn: risk_band
+		sortByColumn: risk_order
+
+		annotation SummarizationSetBy = User
+
+	column expected_monthly_loss_inr
+		dataType: double
+		formatString: ₹#,0
+		lineageTag: f822b6a6-0bda-5d5a-9d9f-c814d52b881a
+		summarizeBy: none
+		sourceColumn: expected_monthly_loss_inr
+
+		annotation SummarizationSetBy = User
+
+	column main_risk_reason
+		dataType: string
+		lineageTag: 816028a4-aa52-572a-a631-f995f4dbf70b
+		summarizeBy: none
+		sourceColumn: main_risk_reason
+
+		annotation SummarizationSetBy = User
+
+	column risk_order
+		dataType: int64
+		isHidden
+		lineageTag: 9dcb69ac-b81c-5c44-ac9a-338522ae7239
+		summarizeBy: none
+		sourceColumn: risk_order
+
+		annotation SummarizationSetBy = User
+
+	column tenure_order
+		dataType: int64
+		isHidden
+		lineageTag: d5e41982-4006-5deb-92bf-e325d941788c
+		summarizeBy: none
+		sourceColumn: tenure_order
+
+		annotation SummarizationSetBy = User
+
+	partition customers_scored = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "customers_scored.csv"), [Delimiter = ",", Columns = 33, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"customer_id", type text}, {"gender", type text}, {"senior_citizen", type text}, {"partner", type text}, {"dependents", type text}, {"tenure_months", Int64.Type}, {"phone_service", type text}, {"multiple_lines", type text}, {"internet_service", type text}, {"online_security", type text}, {"online_backup", type text}, {"device_protection", type text}, {"tech_support", type text}, {"streaming_tv", type text}, {"streaming_movies", type text}, {"contract", type text}, {"paperless_billing", type text}, {"payment_method", type text}, {"monthly_charges", type number}, {"total_charges", type number}, {"churn", type text}, {"churn_flag", Int64.Type}, {"monthly_charges_inr", type number}, {"total_charges_inr", type number}, {"tenure_group", type text}, {"num_addon_services", Int64.Type}, {"persona", type text}, {"churn_probability", type number}, {"risk_band", type text}, {"expected_monthly_loss_inr", type number}, {"main_risk_reason", type text}, {"risk_order", Int64.Type}, {"tenure_order", Int64.Type}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

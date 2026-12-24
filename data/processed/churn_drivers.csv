@@ -1,0 +1,23 @@
+feature,coefficient,odds_ratio,factor,effect,importance_rank
+contract_Two year,-1.3209085602054464,0.26689270368527446,Two-year contract (vs month-to-month),Lowers risk,1
+internet_service_Fiber optic,1.0826866123151844,2.95260140011538,Fiber internet (vs DSL),Raises risk,2
+internet_service_No,-1.0051392476872847,0.365993667483799,No internet (vs DSL),Lowers risk,3
+tenure_months,-0.8035546661373982,0.44773458508533376,Longer tenure (+25 months),Lowers risk,4
+contract_One year,-0.689428375443567,0.5018628642258215,One-year contract (vs month-to-month),Lowers risk,5
+payment_method_Electronic check,0.38076697252560976,1.463406551741076,Pays by electronic check (vs bank transfer),Raises risk,6
+paperless_billing_Yes,0.3667131211283419,1.4429838981385632,Paperless billing,Raises risk,7
+online_security_Yes,-0.35984997828800186,0.6977810005194125,Has online security,Lowers risk,8
+multiple_lines_Yes,0.35772394297454374,1.4300707848967666,Has multiple lines,Raises risk,9
+streaming_tv_Yes,0.34905223158975035,1.4177232383467118,Streams TV,Raises risk,10
+streaming_movies_Yes,0.3470154149714189,1.4148385348979093,Streams movies,Raises risk,11
+phone_service_Yes,-0.32140567228348754,0.7251290265667989,Has phone service,Lowers risk,12
+tech_support_Yes,-0.3065352619579431,0.735992565182906,Has tech support,Lowers risk,13
+dependents_Yes,-0.23768200758017374,0.7884533734302539,Has dependents,Lowers risk,14
+monthly_charges,-0.205454205431213,0.8142773831949752,"Higher monthly bill (+₹2,550)",Lowers risk,15
+senior_citizen_Yes,0.14409537080757107,1.1549942560073383,Senior citizen,Raises risk,16
+payment_method_Mailed check,0.10083518359840367,1.1060943242530288,Pays by mailed check (vs bank transfer),Raises risk,17
+online_backup_Yes,-0.09497565411822817,0.9093950742236854,Has online backup,Lowers risk,18
+payment_method_Credit card (automatic),-0.04458539549520899,0.9563939248734931,Pays by credit card (vs bank transfer),Lowers risk,19
+device_protection_Yes,0.031788321665767026,1.0322989668502731,Has device protection,Raises risk,20
+gender_Male,0.023316681157162865,1.0235906400946069,Male,Raises risk,21
+partner_Yes,0.022165981505915075,1.0224134721153129,Has a partner,Raises risk,22

@@ -1,0 +1,272 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "actionTable",
+  "position": {
+    "x": 303.60082701585117,
+    "y": 198.16623018607856,
+    "z": 1700,
+    "height": 393.79186767746381,
+    "width": 960.344038594073,
+    "tabOrder": 1700
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "action_list"
+                    }
+                  },
+                  "Property": "customer_id"
+                }
+              },
+              "queryRef": "action_list.customer_id",
+              "nativeQueryRef": "customer_id",
+              "displayName": "Customer"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "action_list"
+                    }
+                  },
+                  "Property": "persona"
+                }
+              },
+              "queryRef": "action_list.persona",
+              "nativeQueryRef": "persona",
+              "displayName": "Persona"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "action_list"
+                    }
+                  },
+                  "Property": "contract"
+                }
+              },
+              "queryRef": "action_list.contract",
+              "nativeQueryRef": "contract",
+              "displayName": "Contract"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "action_list"
+                    }
+                  },
+                  "Property": "tenure_months"
+                }
+              },
+              "queryRef": "action_list.tenure_months",
+              "nativeQueryRef": "tenure_months",
+              "displayName": "Tenure (mo)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "action_list"
+                    }
+                  },
+                  "Property": "payment_method"
+                }
+              },
+              "queryRef": "action_list.payment_method",
+              "nativeQueryRef": "payment_method",
+              "displayName": "Payment"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "action_list"
+                    }
+                  },
+                  "Property": "internet_service"
+                }
+              },
+              "queryRef": "action_list.internet_service",
+              "nativeQueryRef": "internet_service",
+              "displayName": "Internet"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "action_list"
+                    }
+                  },
+                  "Property": "monthly_charges_inr"
+                }
+              },
+              "queryRef": "action_list.monthly_charges_inr",
+              "nativeQueryRef": "monthly_charges_inr",
+              "displayName": "Bill ₹"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "action_list"
+                    }
+                  },
+                  "Property": "churn_probability"
+                }
+              },
+              "queryRef": "action_list.churn_probability",
+              "nativeQueryRef": "churn_probability",
+              "displayName": "Churn risk"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "action_list"
+                    }
+                  },
+                  "Property": "expected_monthly_loss_inr"
+                }
+              },
+              "queryRef": "action_list.expected_monthly_loss_inr",
+              "nativeQueryRef": "expected_monthly_loss_inr",
+              "displayName": "Expected loss ₹/mo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "action_list"
+                    }
+                  },
+                  "Property": "main_risk_reason"
+                }
+              },
+              "queryRef": "action_list.main_risk_reason",
+              "nativeQueryRef": "main_risk_reason",
+              "displayName": "Main reason"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "action_list"
+                  }
+                },
+                "Property": "customer_id"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'High-risk customers to call, sorted by expected monthly loss'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#191919'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

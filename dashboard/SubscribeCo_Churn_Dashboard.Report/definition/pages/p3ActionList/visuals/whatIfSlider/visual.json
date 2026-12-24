@@ -1,0 +1,73 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "whatIfSlider",
+  "position": {
+    "x": 905.72129565816681,
+    "y": 73.677188146106133,
+    "z": 1400,
+    "height": 110.51578221915921,
+    "width": 362.03445899379739,
+    "tabOrder": 1400
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Retention %"
+                    }
+                  },
+                  "Property": "Retention %"
+                }
+              },
+              "queryRef": "Retention %.Retention %",
+              "nativeQueryRef": "Retention %",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Single'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'What-if: % of month-to-month leavers kept'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

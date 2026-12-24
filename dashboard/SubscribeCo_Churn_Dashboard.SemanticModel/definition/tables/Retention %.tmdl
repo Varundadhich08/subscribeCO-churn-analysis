@@ -1,0 +1,26 @@
+table 'Retention %'
+	lineageTag: a5f7a0db-08d1-541f-bee5-9eaa4c4f1484
+
+	measure 'Retention % Value' = IF ( ISFILTERED ( 'Retention %'[Retention %] ), MAX ( 'Retention %'[Retention %] ), 0.2 )
+		formatString: 0%
+		lineageTag: 99e38b39-4506-50fe-871c-5376ca5cc34f
+
+	column 'Retention %'
+		dataType: double
+		formatString: 0%
+		lineageTag: 7ab7332f-d2af-5992-9cae-4c8b8dd8fae9
+		summarizeBy: none
+		sourceColumn: Retention %
+
+		annotation SummarizationSetBy = User
+
+	partition 'Retention %' = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [#"Retention %" = number], List.Transform({0..10}, each {_ * 5 / 100}))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+
